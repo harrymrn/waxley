@@ -66,14 +66,12 @@
    {
     "name": "Race track",
     "votes": 1
-   },
-   {
-    "name": "Theme park",
-    "votes": 1
    }
   ],
   "build_chosen": null,
-  "built": [],
+  "built": [
+   "Theme park"
+  ],
   "born": 1797482858
  },
  "stories": [
@@ -251,6 +249,6 @@
   }
  ],
  "life_day": 3,
- "updated": "2026-12-19 06:09",
+ "updated": "2026-12-19 09:57",
  "tz": "+0200"
 }
