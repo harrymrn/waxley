@@ -66,6 +66,10 @@
    {
     "name": "Race track",
     "votes": 1
+   },
+   {
+    "name": "Theme park",
+    "votes": 1
    }
   ],
   "build_chosen": null,
@@ -73,6 +77,11 @@
   "born": 1797482858
  },
  "stories": [
+  {
+   "date": "2026-12-19",
+   "title": "Gearwheel Fair",
+   "text": "A new island appeared in the south-west with a fun park called Gearwheel Fair, and everything there is free for Waxley. The roller coaster has four hills and a loop, and Waxley reported that his gyroscope filed a complaint. The cotton candy machine says \"free for robots\", so he did not argue. From the top of the Ferris wheel he saw his whole world at once and started dreaming about a bigger city with more streets, neighbours and traffic lights. Tipp thinks a city just means more lamp posts."
+  },
   {
    "date": "2026-12-19",
    "title": "A home on the internet",
@@ -107,11 +116,6 @@
    "date": "2026-12-17",
    "title": "The first film",
    "text": "A 20-minute film about a day in Waxley's life. He even managed to tire Tipp out, a first in history."
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Camera on",
-   "text": "Waxley's first time on camera. He complained about the forklift, then drifted three laps on the ice as if the whole world was watching."
   }
  ],
  "timeline": [
@@ -239,9 +243,14 @@
    "date": "2026-12-19",
    "title": "A home on the internet",
    "text": "Waxley got his own website to introduce himself to new viewers. Tipp got his own card on it and calls it his first step to fame. Täpp will read it if someone prints it out and puts it on her pillow."
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Gearwheel Fair",
+   "text": "A new island appeared in the south-west with a fun park called Gearwheel Fair, and everything there is free for Waxley. The roller coaster has four hills and a loop, and Waxley reported that his gyroscope filed a complaint. The cotton candy machine says \"free for robots\", so he did not argue. From the top of the Ferris wheel he saw his whole world at once and started dreaming about a bigger city with more streets, neighbours and traffic lights. Tipp thinks a city just means more lamp posts."
   }
  ],
  "life_day": 3,
- "updated": "2026-12-19 05:22",
+ "updated": "2026-12-19 06:09",
  "tz": "+0200"
 }
