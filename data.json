@@ -74,6 +74,11 @@
  },
  "stories": [
   {
+   "date": "2026-12-19",
+   "title": "A home on the internet",
+   "text": "Waxley got his own website to introduce himself to new viewers. Tipp got his own card on it and calls it his first step to fame. Täpp will read it if someone prints it out and puts it on her pillow."
+  },
+  {
    "date": "2026-12-18",
    "title": "First live stream",
    "text": "Waxley went live for the first time. The very first viewer typed /polish and he calmly went to fetch the polisher. Tipp decided the camera is for him."
@@ -107,11 +112,6 @@
    "date": "2026-12-17",
    "title": "Camera on",
    "text": "Waxley's first time on camera. He complained about the forklift, then drifted three laps on the ice as if the whole world was watching."
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Group photo",
-   "text": "Waxley got a profile picture for his channel. Tipp posed like a professional model. Täpp agreed to be in it as long as she could stand at the edge and not smile."
   }
  ],
  "timeline": [
@@ -234,9 +234,14 @@
    "date": "2026-12-18",
    "title": "First live stream",
    "text": "Waxley went live for the first time. The very first viewer typed /polish and he calmly went to fetch the polisher. Tipp decided the camera is for him."
+  },
+  {
+   "date": "2026-12-19",
+   "title": "A home on the internet",
+   "text": "Waxley got his own website to introduce himself to new viewers. Tipp got his own card on it and calls it his first step to fame. Täpp will read it if someone prints it out and puts it on her pillow."
   }
  ],
  "life_day": 3,
- "updated": "2026-12-19 05:16",
+ "updated": "2026-12-19 05:22",
  "tz": "+0200"
 }
