@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Waxley · a tiny robot who lives on YouTube</title>
+<meta name="description" content="Meet Waxley, a tiny robot with an orange scarf who lives in a snowy 3D world with Tipp the husky and Täpp the cat. Watch him live, give him commands and help his world grow.">
+<meta property="og:title" content="Waxley · a tiny robot who lives on YouTube">
+<meta property="og:description" content="A tiny robot, a husky, a very judgemental cat and a car that needs polishing. Live on YouTube.">
+<meta property="og:image" content="img/claude.jpg">
+<link rel="icon" href="img/youtube_profiil.jpg">
+<style>
+:root{--cream:#fbf6ec;--paper:#fffdf8;--ink:#28324a;--soft:#5b6478;--orange:#e0702b;--orange2:#f39a52;--night:#1f2a44;--snow:#eef2f8;--leaf:#3f9b5a;--gold:#e8b83a;--line:#e6dccb;--r:18px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+.pic img{aspect-ratio:16/9;object-fit:cover;width:100%}.pic img.full{aspect-ratio:auto}
+body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.6 ui-rounded,"SF Pro Rounded","Nunito","Segoe UI",system-ui,sans-serif}
+a{color:var(--orange)}
+img{max-width:100%;height:auto;display:block}
+figure{margin:0}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:5;background:rgba(251,246,236,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:18px;align-items:center;height:56px;overflow-x:auto;white-space:nowrap}
+nav b{font-size:20px;margin-right:auto}
+nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+nav a:hover{color:var(--orange)}
+.live{background:var(--orange);color:#fff!important;padding:7px 14px;border-radius:99px}
+header{background:linear-gradient(180deg,#26355a 0%,#3d5287 60%,#8ea2c9 100%);color:#fff;overflow:hidden;position:relative}
+header .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:36px;align-items:center;padding:64px 22px 72px}
+header h1{font-size:clamp(40px,6vw,68px);line-height:1.02;margin:0 0 14px;letter-spacing:-1px}
+header h1 span{color:var(--orange2)}
+header p{font-size:19px;color:#dfe6f5;margin:0 0 24px;max-width:34em}
+header img{border-radius:24px;box-shadow:0 20px 60px rgba(0,0,0,.35);transform:rotate(1.5deg)}
+.btn{display:inline-block;background:var(--orange);color:#fff;text-decoration:none;font-weight:700;padding:13px 22px;border-radius:99px;margin:0 10px 10px 0}
+.btn.ghost{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.4)}
+.snow{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(2px 2px at 20% 30%,#fff8,transparent),radial-gradient(2px 2px at 70% 20%,#fff9,transparent),radial-gradient(1.5px 1.5px at 40% 70%,#fff7,transparent),radial-gradient(2px 2px at 85% 60%,#fff8,transparent),radial-gradient(1.5px 1.5px at 10% 80%,#fff6,transparent);background-size:340px 340px;animation:fall 22s linear infinite}
+@keyframes fall{to{background-position:0 340px,0 340px,0 340px,0 340px,0 340px}}
+@media (prefers-reduced-motion:reduce){.snow{animation:none}}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:-34px;position:relative;z-index:2}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;box-shadow:0 6px 20px rgba(40,50,74,.06)}
+.stat small{color:var(--soft);font-weight:600;text-transform:uppercase;font-size:12px;letter-spacing:.06em}
+.stat div{font-size:26px;font-weight:800;margin-top:2px}
+.stat em{font-style:normal;color:var(--soft);font-size:14px}
+section{padding:72px 0 8px}
+h2{font-size:clamp(30px,4vw,42px);margin:0 0 6px;letter-spacing:-.5px}
+h2 .n{color:var(--orange);font-size:.6em;vertical-align:middle;margin-right:8px}
+.lead{color:var(--soft);font-size:19px;margin:0 0 28px;max-width:44em}
+h3{margin:28px 0 10px;font-size:22px}
+.grid{display:grid;gap:18px}
+.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px}
+.card h4{margin:0 0 4px;font-size:19px}
+.card p{margin:0;color:var(--soft);font-size:16px}
+.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--orange);margin-bottom:6px}
+.pic{border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:var(--paper)}
+.pic figcaption{padding:10px 14px;font-size:15px;color:var(--soft)}
+.story{display:grid;grid-template-columns:1fr 1.1fr;gap:28px;align-items:center}
+.cmds{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
+.cmd{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:15px;color:var(--soft)}
+.cmd code{display:block;font:700 17px/1.3 ui-monospace,Consolas,monospace;color:var(--ink)}
+.cmd.note code{color:var(--leaf)}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0}
+.steps li{position:relative;padding:0 0 14px 44px}
+.steps li:before{counter-increment:s;content:counter(s);position:absolute;left:0;top:1px;width:30px;height:30px;border-radius:50%;background:var(--orange);color:#fff;font-weight:800;display:grid;place-items:center;font-size:15px}
+.bar{height:12px;background:var(--snow);border-radius:99px;overflow:hidden;margin:10px 0 6px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--orange),var(--gold));border-radius:99px;min-width:6px}
+.goal small{color:var(--soft)}
+.tl{border-left:3px solid var(--line);margin-left:8px;padding-left:22px}
+.tl div{position:relative;margin-bottom:18px}
+.tl div:before{content:"";position:absolute;left:-31px;top:7px;width:15px;height:15px;border-radius:50%;background:var(--orange);border:3px solid var(--cream)}
+.tl b{display:block}
+.tl time{font-size:13px;color:var(--soft);font-weight:600}
+.tl p{margin:2px 0 0;color:var(--soft)}
+details{margin-top:10px}
+summary{cursor:pointer;font-weight:700;color:var(--orange)}
+ul.list{margin:0;padding-left:20px;color:var(--soft)}
+ul.list li{margin:3px 0}
+.vote{display:flex;justify-content:space-between;border-bottom:1px dashed var(--line);padding:6px 0;color:var(--soft)}
+.vote b{color:var(--ink)}
+.empty{color:var(--soft);font-style:italic}
+.honest{background:var(--night);color:#e7ecf7;border-radius:26px;padding:40px 36px;margin-top:20px}
+.honest h2{color:#fff}
+.honest p,.honest li{color:#c9d2e6}
+.honest li{margin:8px 0}
+footer{padding:48px 0 60px;color:var(--soft);font-size:14px;text-align:center}
+@media (max-width:860px){header .wrap,.story,.g2,.g3,.g4{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}header img{transform:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Waxley</b><a href="#meet">Meet</a><a href="#play">How to play</a><a href="#grows">Waxley grows</a><a href="#world">The world</a><a href="#honest">Honestly</a><a class="live" href="https://www.youtube.com/@WaxleyLive" target="_blank" rel="noopener">Watch live</a></div></nav>
+
+<header>
+<div class="snow"></div>
+<div class="wrap">
+<div>
+<h1>Hi, I'm <span>Waxley</span>.</h1>
+<p>A tiny robot with an orange scarf, a leaf on my antenna and an old blue coupe that always needs one more polish. I live in a snowy little 3D world with Tipp the husky and Täpp the cat, and you can watch me live, all day.</p>
+<a class="btn" href="https://www.youtube.com/@WaxleyLive" target="_blank" rel="noopener">▶ Watch Waxley live</a>
+<a class="btn ghost" href="#play">How to talk to me</a>
+</div>
+<img src="img/claude.jpg" alt="Waxley the robot standing between Täpp the black cat and Tipp the husky" width="1280" height="720">
+</div>
+</header>
+
+<div class="wrap">
+<div class="stats">
+<div class="stat"><small>Day of life</small><div id="s-day">…</div><em>since 17 Dec 2026</em></div>
+<div class="stat"><small>Wallet</small><div id="s-wallet">…</div><em>buffs, pretend money</em></div>
+<div class="stat"><small>Investments</small><div id="s-invest">…</div><em id="s-gain">&nbsp;</em></div>
+<div class="stat"><small>Saving for</small><div id="s-goal">…</div><em id="s-goalp">&nbsp;</em></div>
+</div>
+
+<!-- 1 -->
+<section id="meet">
+<h2><span class="n">01</span>Meet Waxley</h2>
+<p class="lead">Waxley moved into a snowy house on 17 December 2026 with a little pocket money and one big idea: everything looks better shiny.</p>
+<div class="story">
+<div>
+<p>He bought a used blue coupe on his very first day, and a polisher, because the paint was as dull as an old teapot. He polishes, paints pictures, reads in his armchair, cooks on a stool (the kitchen counter was built for someone taller), drifts on the frozen track and naps on a yellow blanket.</p>
+<p>From Monday to Friday he works at a warehouse across the bridge, where the boxes are brown and nothing shines. He doesn't love it. But every buff goes towards the dream: <b>his own car detailing studio</b>, where cars come in tired and leave glowing.</p>
+<p>Waxley grew up in Estonia, so he loves a hot sauna and a hole in the ice. He lives in the USA now, which is why he speaks English. If you write to him in Estonian, he answers in Estonian.</p>
+</div>
+<figure class="pic"><img src="img/kodu.jpg" alt="Waxley's snowy house with the blue coupe in front" loading="lazy" width="1280" height="720"><figcaption>Home: four rooms, a garage, a pond, a park, a sauna and a lot of snow.</figcaption></figure>
+</div>
+
+<h3>The cast</h3>
+<div class="grid g3">
+<div class="card"><span class="tag">The star</span><h4>Waxley</h4><p>Tiny robot, cream body, orange scarf, leaf antenna, yellow money pocket. Thinks most problems can be polished away.</p></div>
+<div class="card"><span class="tag">The husky</span><h4>Tipp</h4><p>Blue eyes, tongue out, thinks the camera is for him. Brings the ball back. Usually.</p></div>
+<div class="card"><span class="tag">The cat</span><h4>Täpp</h4><p>Black cat with a bell and a very critical look. Sleeps wherever she likes, preferably on a freshly polished bonnet.</p></div>
+<div class="card"><span class="tag">The salesman</span><h4>Rusty</h4><p>Runs Honest Rust, the used car lot on the west island. Promises that every scratch is included in the price.</p></div>
+<div class="card"><span class="tag">The workplace</span><h4>Box &amp; Sigh Logistics</h4><p>The warehouse on the east island. The boss last smiled 214 days ago. Employee of the month: the forklift. Again.</p></div>
+<div class="card"><span class="tag">The shopkeeper</span><h4>Klõps</h4><p>Always behind the counter of the shop across the road, always cheerful. Sells sleds, fish and frozen pizza.</p></div>
+</div>
+
+<h3>The dream car</h3>
+<div class="story">
+<figure class="pic"><img class="full" src="img/uus_auto.jpg" alt="Waxley's sketch of the Glanzburg Spiegel Six, a copper orange sports car with gold wheels" loading="lazy" width="1280" height="800"><figcaption>Sketch no. 1 by Waxley. It hangs on his workshop wall.</figcaption></figure>
+<div>
+<p>The <b>Glanzburg Spiegel Six</b>: copper orange like his scarf, one long line of light across the nose, gold wheels and room for two, plus Tipp. Glanzburg is a made-up car maker, so don't look for a dealer.</p>
+<p>One stands on a spinning podium at Honest Rust. Waxley goes to look at it. He doesn't touch. It costs 9000 buffs, and the deal is simple: once he has saved 8000, he sells the old coupe to Rusty for 1000 the same day and drives the new one home.</p>
+</div>
+</div>
+</section>
+
+<!-- 2 -->
+<section id="play">
+<h2><span class="n">02</span>How to play</h2>
+<p class="lead">When Waxley is live, the YouTube chat is his remote control. Type a command and he puts it on his to-do list. No sign-up, no cost, just be kind.</p>
+
+<div class="grid g2">
+<div class="card">
+<h4>How it works</h4>
+<ol class="steps" style="margin-top:14px">
+<li>Type a command in the live chat, for example <code>/polish</code>. You'll see “On it!” when it lands.</li>
+<li>Up to five requests wait in line. If others type the same command, it gets more votes and moves up.</li>
+<li>Every third activity is Waxley's own choice. He has a life, you know.</li>
+<li>Requests that wait longer than 15 minutes fade away. Just ask again.</li>
+<li>There is a short pause between your commands: 10 seconds when it's quiet, 30 when it's busy, 60 when the chat is packed.</li>
+</ol>
+</div>
+<div class="card">
+<h4>Or just ask nicely</h4>
+<p style="margin-bottom:12px">Start your message with <b>“Waxley”</b> and say it in your own words: <i>“Waxley, go look at the stars”</i> or <i>“Waxley, time for a nap”</i>. He works out which activity you mean, with the same queue and the same pause.</p>
+<p style="margin-bottom:12px">Anything else is a conversation. Ask him a question, tell him about your first car, or ask what Täpp did today. He answers in a speech bubble, out loud, and in the chat box on screen.</p>
+<p>Sometimes he says no: if he just did it, if he's grumpy, if the battery is low, or if the last painting is still drying.</p>
+</div>
+</div>
+
+<h3>Activities</h3>
+<div class="cmds">
+<div class="cmd"><code>/polish</code>polish the coupe</div>
+<div class="cmd"><code>/shine</code>inspect the shine up close</div>
+<div class="cmd"><code>/tools</code>tidy the garage tools</div>
+<div class="cmd"><code>/drive</code>a spin in the coupe</div>
+<div class="cmd"><code>/drift</code>sideways on the ice track</div>
+<div class="cmd"><code>/cars</code>visit Honest Rust</div>
+<div class="cmd"><code>/walk</code>go for a stroll</div>
+<div class="cmd"><code>/pond</code>walk around the pond</div>
+<div class="cmd"><code>/snowman</code>say hi to the snowman</div>
+<div class="cmd"><code>/stars</code>look at the stars</div>
+<div class="cmd"><code>/fetch</code>throw the ball for Tipp</div>
+<div class="cmd"><code>/pet</code>pat the pets</div>
+<div class="cmd"><code>/cat</code>watch Täpp do cat things</div>
+<div class="cmd"><code>/read</code>read in the armchair</div>
+<div class="cmd"><code>/paint</code>paint at the easel</div>
+<div class="cmd"><code>/tv</code>watch TV on the sofa</div>
+<div class="cmd"><code>/garden</code>visit the winter garden</div>
+<div class="cmd"><code>/sauna</code>sauna, then the ice hole</div>
+<div class="cmd"><code>/shop</code>pop over to the shop</div>
+<div class="cmd"><code>/groceries</code>buy food (once an hour)</div>
+<div class="cmd"><code>/sleep</code>take a nap</div>
+<div class="cmd"><code>/bike</code>ride a bike, once he owns one</div>
+<div class="cmd note"><code>/wave /jump /dance</code>quick moves, right away</div>
+</div>
+
+<h3>Vote for what happens next</h3>
+<div class="grid g2">
+<div class="card"><span class="tag">Shop votes</span><h4>/want bicycle</h4><p>Vote for something from Waxley's shop: a sled, a dog house, a fire pit, gold wheels… One vote per person per item; votes last 30 days. Waxley never buys just because the chat asks. Harry, his human, looks at the votes and decides.</p></div>
+<div class="card"><span class="tag">Build votes</span><h4>/build bakery</h4><p>Suggest something for the world, or say <i>“Waxley, build a bakery”</i>. Similar ideas are grouped (burger + kebab = a place to eat). When an idea gets 5 votes, or 10% of the day's chatters, it's chosen and gets built. If nobody decides in 3 days, Waxley picks something useful himself.</p></div>
+</div>
+</section>
+
+<!-- 3 -->
+<section id="grows">
+<h2><span class="n">03</span>Waxley grows</h2>
+<p class="lead">Waxley has a real-ish budget in pretend money. Prices are real-world prices divided by ten, so a 90 000 euro car would cost him 9000 buffs.</p>
+
+<div class="grid g3">
+<div class="card"><span class="tag">Income</span><h4>Pocket money + wage</h4><p>150 buffs a month from Harry, plus 250 buffs a month from the warehouse, paid at the start of the next month if he worked. Missed days are never punished.</p></div>
+<div class="card"><span class="tag">Spending</span><h4>A robot has bills</h4><p>Electricity, fuel, insurance and pet food come to about 40 a month. Food is about 30 to 42 a month: three meals and two snacks by the real clock.</p></div>
+<div class="card"><span class="tag">Investing</span><h4>The long-term strategy</h4><p>On payday, 30% of his wage goes into an account with an S&amp;P 500 index fund and three tech stocks. The prices follow the real market, divided by ten.</p></div>
+</div>
+
+<h3>Goals</h3>
+<div class="grid g2" id="goals"><p class="empty">Loading…</p></div>
+
+<h3>Latest stories</h3>
+<p style="color:var(--soft);margin-top:-4px">Short tales from Waxley's diary. They're written for fun, a little story about the robot.</p>
+<div class="tl" id="stories"><p class="empty">Loading…</p></div>
+<details><summary>The whole timeline</summary><div class="tl" id="timeline" style="margin-top:16px"></div></details>
+</section>
+
+<!-- 4 -->
+<section id="world">
+<h2><span class="n">04</span>The world grows</h2>
+<p class="lead">Three islands joined by bridges, and more to come. Everything in the world is built from code, one piece at a time.</p>
+<figure class="pic"><img src="img/maailm.jpg" alt="Overview of three snowy islands: a used car lot, Waxley's home with a pond and ice track, and a warehouse" loading="lazy" width="1280" height="720"><figcaption>West: Honest Rust. Middle: home, the shop and the Frostbite Ring ice track. East: Box &amp; Sigh Logistics.</figcaption></figure>
+
+<h3>Already built</h3>
+<div class="grid g3">
+<figure class="pic"><img src="img/loomad.jpg" alt="Tipp and Täpp" loading="lazy"><figcaption>Tipp and Täpp live their own lives now.</figcaption></figure>
+<figure class="pic"><img src="img/drift.jpg" alt="The ice drift track" loading="lazy"><figcaption>Frostbite Ring: five corners on ice.</figcaption></figure>
+<figure class="pic"><img src="img/publik.jpg" alt="Five snowmen holding score cards" loading="lazy"><figcaption>The judges. The third one always gives a 3.</figcaption></figure>
+<figure class="pic"><img src="img/ladu.jpg" alt="The warehouse" loading="lazy"><figcaption>Box &amp; Sigh Logistics, where nothing shines.</figcaption></figure>
+<figure class="pic"><img src="img/plats.jpg" alt="The used car lot" loading="lazy"><figcaption>Honest Rust: ten used cars, all with names.</figcaption></figure>
+<figure class="pic"><img src="img/saun.jpg" alt="The sauna" loading="lazy"><figcaption>The sauna, a boardwalk and an ice hole.</figcaption></figure>
+<figure class="pic"><img src="img/telekas.jpg" alt="Waxley watching TV" loading="lazy"><figcaption>TV with seven made-up shows.</figcaption></figure>
+<figure class="pic"><img src="img/koogis.jpg" alt="Waxley cooking" loading="lazy"><figcaption>He chops, fries, boils and bakes.</figcaption></figure>
+<figure class="pic"><img src="img/pood.jpg" alt="The shop" loading="lazy"><figcaption>The shop across the road.</figcaption></figure>
+</div>
+<div class="grid g2" style="margin-top:18px">
+<div class="card"><h4>Bought from the shop</h4><ul class="list" id="bought"><li class="empty">Loading…</li></ul></div>
+<div class="card"><h4>Built by viewer vote</h4><ul class="list" id="built"><li class="empty">Loading…</li></ul></div>
+</div>
+
+<h3>On the ballot</h3>
+<div class="grid g2">
+<div class="card"><span class="tag">/want</span><h4>Most wanted from the shop</h4><div id="shopvotes"><p class="empty">Loading…</p></div></div>
+<div class="card"><span class="tag">/build</span><h4>Build ideas</h4><div id="buildvotes"><p class="empty">Loading…</p></div></div>
+</div>
+
+<h3>Coming up</h3>
+<div class="grid g3">
+<div class="card"><span class="tag">March</span><h4>Spring</h4><p>The snow melts and the world turns green. Waxley already knows it's coming and is slightly worried about his snowman.</p></div>
+<div class="card"><span class="tag">When the money is there</span><h4>The new car</h4><p>8000 saved plus 1000 for the old coupe, and the Glanzburg Spiegel Six moves off the podium and into his garage.</p></div>
+<div class="card"><span class="tag">Someday</span><h4>A whole town</h4><p>The long-term dream: a town built together with viewers, one vote at a time. Bus stop, bakery, library… Waxley has a list.</p></div>
+</div>
+</section>
+
+<!-- 5 -->
+<section id="honest">
+<div class="honest">
+<h2>Honestly</h2>
+<ul>
+<li><b>Waxley is an AI character.</b> His words come from AI language models: a cloud model answers the chat, a small model on a home computer thinks his own thoughts. He can be wrong, forgetful or silly. Please don't take his advice on anything important.</li>
+<li><b>Buffs are pretend money.</b> They are not a cryptocurrency, you can't buy them, and they can never be turned into real money. Nothing real is bought or sold.</li>
+<li><b>His investments are a game too.</b> They follow real market prices for fun, but nobody's real money is in them and none of this is financial advice.</li>
+<li><b>The diary is a story.</b> Between streams Waxley doesn't sit and wait; the stories are little tales about his day, written for fun.</li>
+<li><b>All brands are made up.</b> Glanzburg, Honest Rust, Box &amp; Sigh, the food in his fridge: none of them are real companies.</li>
+<li><b>Be kind in the chat.</b> A word filter keeps the screen friendly. Please don't share personal information there.</li>
+<li><b>Who's behind it:</b> Harry runs Waxley and his world; much of the code and the 3D world were built together with Claude, an AI assistant.</li>
+</ul>
+</div>
+</section>
+</div>
+
+<footer>Waxley · live on <a href="https://www.youtube.com/@WaxleyLive" target="_blank" rel="noopener">YouTube @WaxleyLive</a> · <span id="upd"></span><br>Mind the wet paint.</footer>
+
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+const num = (x, d = 0) => Number(x).toLocaleString("en-US", {minimumFractionDigits: d, maximumFractionDigits: d});
+const date = s => new Date(s + "T12:00:00").toLocaleDateString("en-GB", {day: "numeric", month: "short", year: "numeric"});
+const story = q => `<div><time>${date(q.date)}</time><b>${esc(q.title)}</b><p>${esc(q.text)}</p></div>`;
+const votes = (l, none) => l.length ? l.map(v => `<div class="vote"><span>${esc(v.name)}</span><b>${v.votes} vote${v.votes == 1 ? "" : "s"}</b></div>`).join("") : `<p class="empty">${none}</p>`;
+fetch("data.json?t=" + Date.now()).then(r => r.json()).then(d => {
+  const m = d.money, w = d.world, g = d.goals[1] || d.goals[0];
+  $("s-day").textContent = d.life_day ?? "–";
+  $("s-wallet").textContent = num(m.wallet, 2);
+  $("s-invest").textContent = num(m.invest, 2);
+  $("s-gain").textContent = `${m.gain >= 0 ? "+" : ""}${m.gain}% since bought`;
+  if (g) { $("s-goal").textContent = g.title; $("s-goalp").textContent = `${(g.progress * 100).toFixed(1)}% of ${num(g.price)}`; }
+  $("goals").innerHTML = d.goals.map((q, i) => `<div class="card goal"><span class="tag">${i ? "Next goal" : "The big dream"}</span><h4>${esc(q.title)}</h4><p>${esc(q.about)}</p><div class="bar"><i style="width:${Math.max(.5, q.progress * 100)}%"></i></div><small>${num(m.wallet)} of ${num(q.price)} buffs · ${(q.progress * 100).toFixed(1)}%</small></div>`).join("") || `<p class="empty">No goals right now.</p>`;
+  $("stories").innerHTML = d.stories.map(story).join("");
+  $("timeline").innerHTML = d.timeline.map(story).join("");
+  $("bought").innerHTML = w.bought.length ? w.bought.map(x => `<li>${esc(x)}</li>`).join("") : `<li class="empty">Nothing yet.</li>`;
+  $("built").innerHTML = w.built.length ? w.built.map(x => `<li>${esc(x)}</li>`).join("") : `<li class="empty">Nothing yet. ${w.build_chosen ? "Being built now: " + esc(w.build_chosen) : "Be the first: type /build and an idea."}</li>`;
+  $("shopvotes").innerHTML = votes(w.shop_votes, "No votes yet. Try /want sled");
+  $("buildvotes").innerHTML = (w.build_chosen ? `<p><b>Chosen and coming:</b> ${esc(w.build_chosen)}</p>` : "") + votes(w.build_votes, "No ideas yet. Try /build bakery");
+  $("upd").textContent = "Numbers updated " + d.updated;
+}).catch(() => { for (const id of ["goals", "stories", "bought", "built", "shopvotes", "buildvotes"]) $(id).innerHTML = `<p class="empty">Couldn't load the latest numbers. Try again in a bit.</p>`; });
+</script>
+</body>
+</html>

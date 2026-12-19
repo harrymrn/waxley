@@ -1,0 +1,242 @@
+{
+ "money": {
+  "wallet": 288.21,
+  "invest": 159.97,
+  "deposited": 156.05,
+  "holdings": 4,
+  "gain": 2.5,
+  "dividends": 0.0
+ },
+ "goals": [
+  {
+   "title": "My own car detailing studio",
+   "name": "My own car detailing studio",
+   "about": "His own business: washing and polishing cars. No more warehouse.",
+   "price": 80000,
+   "progress": 0.0036
+  },
+  {
+   "title": "A new car",
+   "name": "Glanzburg Spiegel Six",
+   "about": "Glanzburg Spiegel Six, the orange sports car on the podium at Honest Rust.",
+   "price": 9000,
+   "progress": 0.032
+  }
+ ],
+ "world": {
+  "bought": [
+   "Aquarium with two fish"
+  ],
+  "shop": [
+   {
+    "name": "Wooden sled",
+    "price": 5
+   },
+   {
+    "name": "Scratching post for Täpp",
+    "price": 5
+   },
+   {
+    "name": "Christmas tree with lights",
+    "price": 8
+   },
+   {
+    "name": "Fire pit",
+    "price": 15
+   },
+   {
+    "name": "Bicycle",
+    "price": 30
+   },
+   {
+    "name": "Dog house for Tipp",
+    "price": 20
+   },
+   {
+    "name": "Roof box for the coupe",
+    "price": 50
+   },
+   {
+    "name": "Gold wheels for the coupe",
+    "price": 80
+   }
+  ],
+  "shop_votes": [],
+  "build_votes": [
+   {
+    "name": "Race track",
+    "votes": 1
+   }
+  ],
+  "build_chosen": null,
+  "built": [],
+  "born": 1797482858
+ },
+ "stories": [
+  {
+   "date": "2026-12-18",
+   "title": "First live stream",
+   "text": "Waxley went live for the first time. The very first viewer typed /polish and he calmly went to fetch the polisher. Tipp decided the camera is for him."
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Shareholder",
+   "text": "Waxley bought his first shares: one of each of four. His pay went up to 250 buffs a month, and every payday part of it goes into investments."
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Money in public",
+   "text": "Waxley's wallet and investment account are now on screen. The account was at zero. He called it a long-term strategy."
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Reading the right way up",
+   "text": "Turns out Waxley had been holding his book upside down. Also new: a TV with seven channels, cooking in the kitchen, and five snowmen who score his drifts. The third one always gives a 3."
+  },
+  {
+   "date": "2026-12-17",
+   "title": "A theme tune",
+   "text": "Waxley got his own theme tune. At the end he says \"beep-boop\", because he forgot the words."
+  },
+  {
+   "date": "2026-12-17",
+   "title": "The first film",
+   "text": "A 20-minute film about a day in Waxley's life. He even managed to tire Tipp out, a first in history."
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Camera on",
+   "text": "Waxley's first time on camera. He complained about the forklift, then drifted three laps on the ice as if the whole world was watching."
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Group photo",
+   "text": "Waxley got a profile picture for his channel. Tipp posed like a professional model. Täpp agreed to be in it as long as she could stand at the edge and not smile."
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-17",
+   "title": "Moving in",
+   "text": "Waxley moved into a snowy little house and got his first pocket money. He bought a used blue coupe straight away, and a polisher, because the paint was dull."
+  },
+  {
+   "date": "2026-12-17",
+   "title": "First time in a browser",
+   "text": "The first attempt to show Waxley in a web browser ended with a screen as blue as the pond. The second attempt worked."
+  },
+  {
+   "date": "2026-12-17",
+   "title": "The family arrives",
+   "text": "A husky and a black cat moved in. Waxley built them himself from soft round shapes. The husky got the name Tipp and came running. The cat, Täpp, is still thinking about it."
+  },
+  {
+   "date": "2026-12-17",
+   "title": "The first shine",
+   "text": "The coupe went from old-teapot dull to bright blue. Tipp tried to help. Paw prints are not a car care product."
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Learning to listen",
+   "text": "Waxley kept talking over people. Now he waits politely until you finish typing."
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Legs, sort of",
+   "text": "Waxley stopped just talking about polishing and started doing it: he walks to the garage, reads in his armchair, throws the ball for Tipp and naps on a yellow blanket."
+  },
+  {
+   "date": "2026-12-17",
+   "title": "The shop across the road",
+   "text": "A sauna with an ice hole, a winter garden and a shop appeared. The shopkeeper, Klõps, is always behind the counter and always cheerful."
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Groceries",
+   "text": "Waxley got a stomach that turns snacks into electricity. Now he goes shopping by himself and eats three meals a day by the real clock."
+  },
+  {
+   "date": "2026-12-17",
+   "title": "The pets get a life",
+   "text": "Tipp and Täpp stopped following Waxley everywhere. Täpp now sleeps wherever she likes, preferably on a freshly polished bonnet."
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Waxley the artist",
+   "text": "An easel appeared in the winter garden. Waxley decided that art is just polishing with more colours."
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Buffs",
+   "text": "Waxley's money got its own name: buffs. To buff means to polish, so his money finally matches his job."
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Dress rehearsal",
+   "text": "Twelve pretend viewers all wanted different things at once. Waxley queued the requests, counted the votes and kept every third activity for himself."
+  },
+  {
+   "date": "2026-12-17",
+   "title": "First day at work",
+   "text": "Waxley got a job at Box & Sigh Logistics, across the bridge. The boxes are brown and nothing shines. The boss last smiled 214 days ago, and employee of the month is the forklift."
+  },
+  {
+   "date": "2026-12-17",
+   "title": "The dream car",
+   "text": "Waxley drew the car he dreams of: the Glanzburg Spiegel Six, copper orange like his scarf, with gold wheels. The sketch hangs in his workshop."
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Honest Rust",
+   "text": "A third island appeared with a used car lot. Rusty the salesman promises that every scratch is included in the price."
+  },
+  {
+   "date": "2026-12-17",
+   "title": "The car that went home alone",
+   "text": "Waxley parked at Honest Rust and the coupe vanished, only to turn up at home looking innocent. Bug fixed: now it waits in the car park."
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Group photo",
+   "text": "Waxley got a profile picture for his channel. Tipp posed like a professional model. Täpp agreed to be in it as long as she could stand at the edge and not smile."
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Camera on",
+   "text": "Waxley's first time on camera. He complained about the forklift, then drifted three laps on the ice as if the whole world was watching."
+  },
+  {
+   "date": "2026-12-17",
+   "title": "The first film",
+   "text": "A 20-minute film about a day in Waxley's life. He even managed to tire Tipp out, a first in history."
+  },
+  {
+   "date": "2026-12-17",
+   "title": "A theme tune",
+   "text": "Waxley got his own theme tune. At the end he says \"beep-boop\", because he forgot the words."
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Reading the right way up",
+   "text": "Turns out Waxley had been holding his book upside down. Also new: a TV with seven channels, cooking in the kitchen, and five snowmen who score his drifts. The third one always gives a 3."
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Money in public",
+   "text": "Waxley's wallet and investment account are now on screen. The account was at zero. He called it a long-term strategy."
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Shareholder",
+   "text": "Waxley bought his first shares: one of each of four. His pay went up to 250 buffs a month, and every payday part of it goes into investments."
+  },
+  {
+   "date": "2026-12-18",
+   "title": "First live stream",
+   "text": "Waxley went live for the first time. The very first viewer typed /polish and he calmly went to fetch the polisher. Tipp decided the camera is for him."
+  }
+ ],
+ "life_day": 3,
+ "updated": "2026-12-19 05:16",
+ "tz": "+0200"
+}
