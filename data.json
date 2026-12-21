@@ -1,10 +1,10 @@
 {
  "money": {
   "wallet": 288.21,
-  "invest": 160.24,
+  "invest": 160.65,
   "deposited": 156.05,
   "holdings": 4,
-  "gain": 2.7,
+  "gain": 2.9,
   "dividends": 0.0
  },
  "goals": [
@@ -62,13 +62,8 @@
    }
   ],
   "shop_votes": [],
-  "build_votes": [
-   {
-    "name": "Race track",
-    "votes": 1
-   }
-  ],
-  "build_chosen": null,
+  "build_votes": [],
+  "build_chosen": "Race track",
   "built": [
    "Theme park"
   ],
@@ -249,6 +244,6 @@
   }
  ],
  "life_day": 6,
- "updated": "2026-12-22 00:00",
+ "updated": "2026-12-22 01:00",
  "tz": "+0200"
 }
