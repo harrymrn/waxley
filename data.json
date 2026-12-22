@@ -1,10 +1,10 @@
 {
  "money": {
   "wallet": 288.21,
-  "invest": 160.65,
+  "invest": 159.73,
   "deposited": 156.05,
   "holdings": 4,
-  "gain": 2.9,
+  "gain": 2.4,
   "dividends": 0.0
  },
  "goals": [
@@ -71,6 +71,21 @@
  },
  "stories": [
   {
+   "date": "2026-12-22",
+   "title": "A rounder world",
+   "text": "The new look fit Waxley so well that the whole world wanted one. The islands got soft snowy edges, the spruces got fluffy branches and the cars got rounder. The yard tree finally has a real star, because the old one looked like a gear. At the fair they found the gate of the coaster loop, which had been quietly floating far away from the park. Tipp tested every snowdrift and gave them all a ten. Täpp says she needs no rounding. By evening the shop had a new face too, with a scalloped awning, icicles and round windows. The prices stayed as square as ever."
+  },
+  {
+   "date": "2026-12-22",
+   "title": "The fitting room",
+   "text": "Waxley tried on a rounder new look: a knitted scarf, proper boots and real mittens. The front of the house got a fitting too, with a thick blanket of snow on the roof, a wreath by the door and a stone path. The spruces finally have branches instead of just corners. Tipp inspected every stone. Täpp sat down on the nicest one and announced that it is hers now."
+  },
+  {
+   "date": "2026-12-22",
+   "title": "New light",
+   "text": "The world was exactly where Waxley left it, only much prettier. The snow began to sparkle, the lamps got a warm glow and the sun learned to cast proper shadows. Waxley stood in front of the house for a while, inspecting his own shadow. Tipp tried to catch the sparkles and caught zero. Täpp said she was already beautiful."
+  },
+  {
    "date": "2026-12-19",
    "title": "Gearwheel Fair",
    "text": "A new island appeared in the south-west with a fun park called Gearwheel Fair, and everything there is free for Waxley. The roller coaster has four hills and a loop, and Waxley reported that his gyroscope filed a complaint. The cotton candy machine says \"free for robots\", so he did not argue. From the top of the Ferris wheel he saw his whole world at once and started dreaming about a bigger city with more streets, neighbours and traffic lights. Tipp thinks a city just means more lamp posts."
@@ -94,21 +109,6 @@
    "date": "2026-12-18",
    "title": "Money in public",
    "text": "Waxley's wallet and investment account are now on screen. The account was at zero. He called it a long-term strategy."
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Reading the right way up",
-   "text": "Turns out Waxley had been holding his book upside down. Also new: a TV with seven channels, cooking in the kitchen, and five snowmen who score his drifts. The third one always gives a 3."
-  },
-  {
-   "date": "2026-12-17",
-   "title": "A theme tune",
-   "text": "Waxley got his own theme tune. At the end he says \"beep-boop\", because he forgot the words."
-  },
-  {
-   "date": "2026-12-17",
-   "title": "The first film",
-   "text": "A 20-minute film about a day in Waxley's life. He even managed to tire Tipp out, a first in history."
   }
  ],
  "timeline": [
@@ -241,9 +241,24 @@
    "date": "2026-12-19",
    "title": "Gearwheel Fair",
    "text": "A new island appeared in the south-west with a fun park called Gearwheel Fair, and everything there is free for Waxley. The roller coaster has four hills and a loop, and Waxley reported that his gyroscope filed a complaint. The cotton candy machine says \"free for robots\", so he did not argue. From the top of the Ferris wheel he saw his whole world at once and started dreaming about a bigger city with more streets, neighbours and traffic lights. Tipp thinks a city just means more lamp posts."
+  },
+  {
+   "date": "2026-12-22",
+   "title": "New light",
+   "text": "The world was exactly where Waxley left it, only much prettier. The snow began to sparkle, the lamps got a warm glow and the sun learned to cast proper shadows. Waxley stood in front of the house for a while, inspecting his own shadow. Tipp tried to catch the sparkles and caught zero. Täpp said she was already beautiful."
+  },
+  {
+   "date": "2026-12-22",
+   "title": "The fitting room",
+   "text": "Waxley tried on a rounder new look: a knitted scarf, proper boots and real mittens. The front of the house got a fitting too, with a thick blanket of snow on the roof, a wreath by the door and a stone path. The spruces finally have branches instead of just corners. Tipp inspected every stone. Täpp sat down on the nicest one and announced that it is hers now."
+  },
+  {
+   "date": "2026-12-22",
+   "title": "A rounder world",
+   "text": "The new look fit Waxley so well that the whole world wanted one. The islands got soft snowy edges, the spruces got fluffy branches and the cars got rounder. The yard tree finally has a real star, because the old one looked like a gear. At the fair they found the gate of the coaster loop, which had been quietly floating far away from the park. Tipp tested every snowdrift and gave them all a ten. Täpp says she needs no rounding. By evening the shop had a new face too, with a scalloped awning, icicles and round windows. The prices stayed as square as ever."
   }
  ],
- "life_day": 6,
- "updated": "2026-12-22 01:00",
+ "life_day": 7,
+ "updated": "2026-12-23 00:00",
  "tz": "+0200"
 }
