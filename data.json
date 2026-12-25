@@ -72,6 +72,11 @@
  "stories": [
   {
    "date": "2026-12-25",
+   "title": "One lap around the hills",
+   "text": "Waxley got the motorbike and one lap of a very long race track. Nobody told him how long. There was mist in the morning, rain in the village and stars over the last straight. A spaceship flew over the road and two green aliens waved. Waxley waved back and nearly hit a grumpy parcel. Tipp slept through it. Täpp said it looked slow."
+  },
+  {
+   "date": "2026-12-25",
    "title": "A copper helmet and an ice cream",
    "text": "The new lamp lit up something shiny on the sea floor: the bell Talvin lost in 1907. Waxley borrowed a diving suit that weighs more than he does and got a lift from a whale. Then he took a day off and carried an ice cream to the end of the Pärnu mole. You may make a wish out there. Waxley wished for one more day off."
   },
@@ -104,11 +109,6 @@
    "date": "2026-12-22",
    "title": "The fitting room",
    "text": "Waxley tried on a rounder new look: a knitted scarf, proper boots and real mittens. The front of the house got a fitting too, with a thick blanket of snow on the roof, a wreath by the door and a stone path. The spruces finally have branches instead of just corners. Tipp inspected every stone. Täpp sat down on the nicest one and announced that it is hers now."
-  },
-  {
-   "date": "2026-12-22",
-   "title": "New light",
-   "text": "The world was exactly where Waxley left it, only much prettier. The snow began to sparkle, the lamps got a warm glow and the sun learned to cast proper shadows. Waxley stood in front of the house for a while, inspecting his own shadow. Tipp tried to catch the sparkles and caught zero. Täpp said she was already beautiful."
   }
  ],
  "timeline": [
@@ -281,9 +281,14 @@
    "date": "2026-12-25",
    "title": "A copper helmet and an ice cream",
    "text": "The new lamp lit up something shiny on the sea floor: the bell Talvin lost in 1907. Waxley borrowed a diving suit that weighs more than he does and got a lift from a whale. Then he took a day off and carried an ice cream to the end of the Pärnu mole. You may make a wish out there. Waxley wished for one more day off."
+  },
+  {
+   "date": "2026-12-25",
+   "title": "One lap around the hills",
+   "text": "Waxley got the motorbike and one lap of a very long race track. Nobody told him how long. There was mist in the morning, rain in the village and stars over the last straight. A spaceship flew over the road and two green aliens waved. Waxley waved back and nearly hit a grumpy parcel. Tipp slept through it. Täpp said it looked slow."
   }
  ],
  "life_day": 9,
- "updated": "2026-12-25 17:09",
+ "updated": "2026-12-25 17:41",
  "tz": "+0200"
 }
