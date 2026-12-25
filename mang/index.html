@@ -54,6 +54,7 @@ body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;oversc
 #m_kapp .rida{display:grid;grid-template-columns:repeat(auto-fill,minmax(62px,1fr));gap:8px;justify-items:center}#m_kapp .rida button{width:62px;height:62px;border-radius:20px;font-size:34px;background:#ffffff1c;border:4px solid transparent}#m_kapp .rida .varv{border-radius:50%;font-size:22px}#m_kapp .rida .on{border-color:#fff;box-shadow:0 0 0 3px #e8743b}#m_kapp .rida .lukus{filter:grayscale(1);opacity:.35}
 @media(max-height:520px){#m_kapp .sakid button{height:46px;font-size:26px}#m_kapp .rida button{width:54px;height:54px;font-size:28px}#m_kapp .rida{grid-template-columns:repeat(auto-fill,minmax(54px,1fr))}#m_nupud{grid-template-columns:repeat(4,auto)!important}}
 @media(orientation:portrait){#m_yles{width:max-content}#m_kapp{left:12px;right:12px;width:auto;top:auto;height:46vh}}
+body.mangib #m_nupud{opacity:.07!important}body.mangib #m_kang{opacity:1!important}
 </style>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"}}</script></head><body>
 <div id="m_algus"><div class="kast"><h1>Waxley's World</h1><p id="m_sel">A small robot, a big little world.</p><div class="riba"><div id="m_riba"></div></div><p id="m_laeb">Loading the world…</p><button id="m_start" hidden>▶ Play</button><p class="vaike" id="m_vihje"></p></div></div>
@@ -1828,7 +1829,7 @@ if(LIVE){document.body.classList.add("live");document.title="Waxley live";const 
    const ts=ime?.60+.07*s(q.t*2.3)+.03*s(q.t*5.1):q.f==="ring"&&m.v-v0<-4.4*dt?-.02:0;m.tõus+=(ts-m.tõus)*Math.min(1,dt*(ime?3:4.5));if(!ime&&Math.abs(m.tõus)<.002)m.tõus=0;
    m.jalg+=((seis||q.f==="peale"&&q.t<1.4?0:1)-m.jalg)*Math.min(1,dt*7);if(m.a>PI)m.a-=2*PI;if(m.a<-PI)m.a+=2*PI;sea();
    K.q=q.f==="ring"?{s:S0+q.l,L:1.6,e:0,v:m.v,x:m.x,y:m.y}:null;
-   for(const c_ of LK.V)if(q.f!=="tagurda"){const dx=m.x-c_.x,dy=m.y-c_.y,e=dx*s(c_.a)-dy*c(c_.a),k=dx*c(c_.a)+dy*s(c_.a);if(Math.abs(e)<c_.L/2+.6&&Math.abs(k)<c_.W/2+.25){K.vead.liiklus++;if(K.logi.length<15)K.logi.push([q.f,+q.l.toFixed(1),+m.x.toFixed(1),+m.y.toFixed(1),+m.v.toFixed(1),c_.m,+c_.x.toFixed(1),+c_.y.toFixed(1),+c_.v.toFixed(1)])}}
+   for(const c_ of LK.V)if(q.f!=="tagurda"){const dx=m.x-c_.x,dy=m.y-c_.y,e=dx*s(c_.a)-dy*c(c_.a),k=dx*c(c_.a)+dy*s(c_.a);if(Math.abs(e)<c_.L/2+.6&&Math.abs(k)<c_.W/2+.25){K.vead.liiklus++;if(K.logi.length<15)K.logi.push([q.f,+(q.l||0).toFixed(1),+m.x.toFixed(1),+m.y.toFixed(1),+m.v.toFixed(1),c_.m,+c_.x.toFixed(1),+c_.y.toFixed(1),+c_.v.toFixed(1)])}}
    me.x=q.kust[0]+(m.x-q.kust[0])*(q.f==="peale"?sm(q.k):1);me.y=q.kust[1]+(m.y-q.kust[1])*(q.f==="peale"?sm(q.k):1);if(q.f==="maha"){me.x=KÕRVAL[0]+(m.x-KÕRVAL[0])*sm(q.k);me.y=KÕRVAL[1]+(m.y-KÕRVAL[1])*sm(q.k)}me.a=turn(me.a,m.a,q.f==="peale"||q.f==="maha"?5*dt:9);me.v=0};
   const s0=a=>Math.sign(s(a));
   // --- sõitja: istub sadulas, käed juhtraual (pööravad kaasa), jalad jalatugedel, kiiver peas ---
@@ -1876,7 +1877,7 @@ if(LIVE){document.body.classList.add("live");document.title="Waxley live";const 
   {const z=(drive?au.x:me.x)>88?133:(drive?au.x:me.x)>27?62:(drive?au.x:me.x)<-38?-59:0;const u=z?12:(drive?au.y:me.y)<-19?20:0;snow.position.x=z;VALGUS.samm(z,u,far)} // päikese vari ja lumesadu käivad saarega kaasas
   if(!still){for(let i=0;i<N;i++){sp[3*i+1]-=dt*(.7+(i%7)*.09);if(sp[3*i+1]<0)sp[3*i+1]=22}sg.attributes.position.needsUpdate=true}
   mullSamm(dt);maaliSamm(dt);koduSamm(dt);LIIKLUS.samm(dt);PIDU.samm();$("pood").hidden=rm!=="Shop"||far;sihiSamm();if(rm==="Shop")hinnakiri(me.x<-14.2);const k=ruum()+(ise.on&&ise.nimi?" · "+(ise.nimi==="eat_meal"&&ise.sook?"eating "+ise.sook.nimi:SILT[ise.nimi]):"");if($("koht").textContent!==k)$("koht").textContent=k};
- R.setAnimationLoop(()=>{let d=Math.min(.4,clock.getDelta());const vahe0=d;do{tick(Math.min(.05,d));d-=.05}while(d>.001);MANG.kaader(vahe0);O.update();otseSamm(vahe0);VALGUS.joonista()});
+ R.setAnimationLoop(()=>{let d=Math.min(.4,clock.getDelta());const vahe0=d;try{do{tick(Math.min(.05,d));d-=.05}while(d>.001);MANG.kaader(vahe0);O.update();otseSamm(vahe0);MANG.vigu=0}catch(e){if(!(MANG.vigu>0))console.error(e);if((MANG.vigu=(MANG.vigu||0)+1)===40)MANG.päästa?.()}VALGUS.joonista()});
  $("abi").textContent=matchMedia("(pointer:coarse)").matches?"Tap the ground to walk there. Drag to look around. Tap a pet to pat it.":"WASD or arrows to move, E for the car, K for the roof. Click the ground to walk there, or a pet to pat it.";
  // ---------- Brauserimäng (25.12.2026): laps juhib, ja kui ei juhi, elab Waxley ise edasi. Oma rahakott (localStorage), netti ega aju ei kasuta. ehita.py paneb selle lehe sisse. ----------
  MANG.siht=O.target;MANG.pildid=JSON.parse($("pildid").textContent);
@@ -1908,6 +1909,7 @@ if(LIVE){document.body.classList.add("live");document.title="Waxley live";const 
  const vota=()=>{if(ise.on&&!MANG.tegu)setIse(false)};
  const maha=()=>{if(vabaRatas())MOTO.maha()};
  const must=f=>{const m=$("m_must");m.classList.add("on");setTimeout(()=>{f();setTimeout(()=>m.classList.remove("on"),60)},290)};
+ MANG.päästa=()=>{try{MANG.tegu=null;if(drive)setDrive(false)}catch{}try{setIse(false)}catch{}ise.ratas=null;ise.soit=null;[me.x,me.y]=KODU;kaamT=0;MANG.vigu=0};   // viga kordub igas kaadris: alustab kodust
  const autoKoju=()=>{if(drive)setDrive(false);AUTOKOJU()};
  const kask=n=>{puudus();sulge();must(()=>{maha();autoKoju();if(me.x>175)[me.x,me.y]=KODU;setIse(false);setIse(true);alusta(n,MANG.nr++);MANG.tegu=n;
   // pikk tee jääb vahele: algab mõni samm enne kohta
@@ -1969,7 +1971,7 @@ if(LIVE){document.body.classList.add("live");document.title="Waxley live";const 
   const t=yl.siht?.();$("m_nool").hidden=!t||!!MANG.tegu;if(t){const X=t[0]-px(),Y=-(t[1]-py());C.getWorldDirection(v4);const a=Math.atan2(X,-Y)-Math.atan2(v4.x,-v4.z);$("m_nool").style.transform=`rotate(${a*180/PI-90}deg)`;tulp.position.set(t[0],4,-t[1]);const kg=tulp.position.distanceTo(C.position);tulp.visible=!ise.on&&kg>9;tulp.material.opacity=Math.min(.3,(kg-9)*.03);const sk=Math.max(.6,Math.min(3,kg/22));tulp.scale.set(sk,Math.max(1,sk),sk)}else tulp.visible=false};
  const tulp=new T.Mesh(new T.CylinderGeometry(.22,.22,8,16,1,true),new T.MeshBasicMaterial({color:"#ffc23a",transparent:true,opacity:.28,side:T.DoubleSide,depthWrite:false,fog:false}));tulp.visible=false;S.add(tulp);
  // --- nupud ja menüü ---
- const NUPUD=[["🚗",()=>MANG.auto(),()=>drive&&!ise.on],["🏍️",moto,vabaRatas],["🎾",()=>kask("play_tipp")],["✨",()=>kask("polish_car")],["🍳",()=>kask("eat_meal")],["📺",()=>kask("watch_tv")],["🎢",()=>kask("ride_coaster")],["🎡",()=>kask("ferris_wheel")],["🍭",()=>kask("cotton_candy")],["🕺",()=>tants()],["🗺️",()=>kaart()],["🎩",()=>AV.kapp()],["🌙",()=>AV.taevas()]],SILDID=[["Car","Auto"],["Motorcycle","Mootorratas"],["Play ball","Palli mängima"],["Polish the car","Poleeri auto"],["Cook and eat","Tee süüa"],["Watch TV","Vaata telekat"],["Roller coaster","Ameerika mäed"],["Ferris wheel","Vaateratas"],["Cotton candy","Suhkruvatt"],["Dance","Tants"],["Map","Kaart"],["Dress up","Riidekapp"],["Change the sky","Vaheta taevast"]];
+ const NUPUD=[["🚗",()=>MANG.auto(),()=>drive&&!ise.on],["🏍️",moto,vabaRatas],["🎾",()=>kask("play_tipp")],["✨",()=>kask("polish_car")],["🍳",()=>kask("eat_meal")],["📺",()=>kask("watch_tv")],["🎮",()=>kask("play_console")],["🎨",()=>kask("paint")],["🎢",()=>kask("ride_coaster")],["🎡",()=>kask("ferris_wheel")],["🍭",()=>kask("cotton_candy")],["🕺",()=>tants()],["🗺️",()=>kaart()],["🎩",()=>AV.kapp()],["🌙",()=>AV.taevas()]],SILDID=[["Car","Auto"],["Motorcycle","Mootorratas"],["Play ball","Palli mängima"],["Polish the car","Poleeri auto"],["Cook and eat","Tee süüa"],["Watch TV","Vaata telekat"],["Play video games","Mängi konsooliga"],["Paint a picture","Maali pilt"],["Roller coaster","Ameerika mäed"],["Ferris wheel","Vaateratas"],["Cotton candy","Suhkruvatt"],["Dance","Tants"],["Map","Kaart"],["Dress up","Riidekapp"],["Change the sky","Vaheta taevast"]];
  ESE.m_tants=()=>[{tee:"tantsi",aeg:7,alg:()=>ytle(rnd(["Watch my feet. All two of them.","Tipp, clap for me.","My gyroscope loves this part."]))}];SILT.m_tants="dancing";
  const tants=()=>{if(MANG.tegu)return;puudus();sulge();maha();if(drive)setDrive(false);const p=[me.x,me.y,me.a],a={...au};setIse(false);setIse(true);Object.assign(au,a);const k=parkis;ise.nimi="m_tants";ise.nr=MANG.nr++;ise.sammud=ESE.m_tants();ise.i=-1;[me.x,me.y,me.a]=p;MANG.tegu="m_tants";jargmine()};
  const nupud=NUPUD.map(([i,f,on],k)=>{const b=document.createElement("button");b.textContent=i;b.onclick=()=>{piiks([[520,0,.05]],.05);if(MANG.tegu&&i!=="🗺️"&&i!=="🌙")return;f()};$("m_nupud").append(b);return{b,on,k}});
@@ -2189,6 +2191,132 @@ if(LIVE){document.body.classList.add("live");document.title="Waxley live";const 
  riietu();tk=.001;
  return{samm,kapp,taevas,kapiKaamera,kastid:KASTID,järel,KASTIKOHAD,lähimKast,ava,ASJAD,J,riietu,sakk,lumememm,linnuparv,ilutulestik,MEMM,TIIK,TORNID,OS,hoid,TV,aknad,taevasNr:n=>{tn=n;tk=3}}})();
 
+ // ---------- Lilla mängukonsool, kaks teleka mängu ja maalimine (25.12.2026). mang.js võtab selle faili sisse. Päris märke ega tuntud tegelasi pole. ----------
+ // Mängud joonistatakse 256 x 144 lõuendile ja suurendatakse telekasse. Waxley mängib ise; kui laps puutepulka liigutab, juhib tema.
+ const KONSOOL=(()=>{
+ const LW=256,LH=144,lõu=document.createElement("canvas");lõu.width=LW;lõu.height=LH;const g=lõu.getContext("2d"),juhus=(a,b)=>a+Math.random()*(b-a);
+ const k_=(v,x,y,w,h)=>{g.fillStyle=v;g.fillRect(Math.round(x),Math.round(y),Math.round(w),Math.round(h))},t_=(x,y,t,n,v="#fff",al="left")=>{g.fillStyle=v;g.font="700 "+n+"px ui-monospace,Consolas,monospace";g.textAlign=al;g.fillText(t,x,y)};
+ let lapsT=0;const laps=()=>lapsT>0,puff=[];const pahv=(x,y,v="#ffd24a",n=8)=>{for(let i=0;i<n;i++)puff.push({x,y,a:juhus(-26,26),b:juhus(-30,18),t:.5,v:i%2?v:"#fff"})};
+ const puffSamm=dt=>{for(let i=puff.length-1;i>=0;i--){const p=puff[i];if((p.t-=dt)<=0){puff.splice(i,1);continue}p.x+=p.a*dt;p.y+=p.b*dt}},puffJoon=(ox=0)=>{for(const p of puff)k_(p.v,p.x-ox,p.y,p.t*6,p.t*6)};
+
+ // --- 1. tankimäng: kaitse kuldset mutrit ---
+ const Q=11,NX=17,NY=13,SU=[[0,-1],[1,0],[0,1],[-1,0]];let M=null;
+ const uusTank=(tase=1,punkte=0)=>{const m=[];for(let y=0;y<NY;y++){m.push([]);for(let x=0;x<NX;x++)m[y].push(0)}
+  // 1 telliskivi, 2 raud, 3 põõsas; pool kaarti peegeldub, nii jääb see ilus
+  for(let y=1;y<NY-2;y++)for(let x=0;x<=NX>>1;x++){let v=0;const r=Math.random();if(y%2&&x%2)v=r<.8?1:2;else if(r<.2)v=1;else if(r<.28)v=3;m[y][x]=m[y][NX-1-x]=v}
+  for(const x of[0,8,16])for(const y of[0,1])m[y][x]=0;for(let x=5;x<12;x++)for(const y of[11,12])m[y][x]=0;for(const[x,y]of[[7,11],[8,11],[9,11],[7,12],[9,12]])m[y][x]=1;
+  M={m,tase,punkte,elud:4,tulemas:6+tase*2,vaen:[],kuulid:[],teke:.5,mina:tank(5,12,0),mutter:0,lõpp:0,teade:"STAGE "+tase,tt:1.6}};
+ const tank=(x,y,d,v)=>({x,y,d,sx:x,sy:y,p:1,kiir:v?juhus(1.5,2.1):4,v,lae:juhus(.4,1.2),kaitse:v?0:2,mõte:0});
+ const kinni=(x,y)=>x<0||y<0||x>=NX||y>=NY||M.m[y][x]===1||M.m[y][x]===2||x===8&&y===12,hõivatud=(x,y,ise_)=>[M.mina,...M.vaen].some(t=>t!==ise_&&!t.surn&&(t.x===x&&t.y===y||t.sx===x&&t.sy===y&&t.p<1));
+ const koht=t=>[(t.sx+(t.x-t.sx)*t.p)*Q,(t.sy+(t.y-t.sy)*t.p)*Q],astu=(t,d)=>{t.d=d;const x=t.x+SU[d][0],y=t.y+SU[d][1];if(kinni(x,y)||hõivatud(x,y,t))return false;t.sx=t.x;t.sy=t.y;t.x=x;t.y=y;t.p=0;return true};
+ const lase=(t,oma)=>{if(t.lae>0||M.kuulid.some(k=>k.t===t))return;t.lae=oma?.36:juhus(1.7,3.4);const[x,y]=koht(t);M.kuulid.push({x:x+Q/2,y:y+Q/2,d:t.d,oma,t});if(oma&&laps())piiks([[320,0,.05]],.02)};
+ // kas sihtmärk on otse ees (raud segab, telliskivi laseb läbi)
+ const joonel=(t,e)=>{for(let d=0;d<4;d++){let x=t.x,y=t.y;for(let i=0;i<17;i++){x+=SU[d][0];y+=SU[d][1];if(x<0||y<0||x>=NX||y>=NY||M.m[y][x]===2||x===8&&y===12)break;if(e.x===x&&e.y===y)return d}}return-1};
+ const teele=(t,siht)=>{const eel=new Map([[t.y*NX+t.x,-1]]),q=[[t.x,t.y]];while(q.length){const[x,y]=q.shift();if(siht(x,y)){let k=y*NX+x,d=-1;while(eel.get(k)!==-1){const e=eel.get(k);d=e%4;k=e>>2}return d}for(let d=0;d<4;d++){const X=x+SU[d][0],Y=y+SU[d][1],k=Y*NX+X;if(kinni(X,Y)&&!(M.m[Y]?.[X]===1&&!(Y>10&&X>6&&X<10))||eel.has(k))continue;eel.set(k,(y*NX+x)*4+d);q.push([X,Y])}}return-1};
+ const tankSamm=dt=>{if(!M)uusTank();const m=M.mina;if(M.tt>0)M.tt-=dt;puffSamm(dt);
+  if(M.lõpp>0){if((M.lõpp-=dt)<=0)M.võit?uusTank(M.tase+1,M.punkte):uusTank();return}
+  if((M.teke-=dt)<0&&M.tulemas>0&&M.vaen.length<Math.min(4,2+M.tase)){const x=rnd([0,8,16]);if(!hõivatud(x,0)){M.vaen.push(tank(x,0,2,rnd(["#ff5d5d","#b98cff","#6fd3ff"])));M.tulemas--;pahv(x*Q+5,5,"#fff",6)}M.teke=1.8}
+  for(const t of[m,...M.vaen]){if(t.lae>0)t.lae-=dt;if(t.kaitse>0)t.kaitse-=dt;if(t.surn){if((t.surn-=dt)<=0){t.surn=0;Object.assign(t,tank(5,12,0))}continue}if(t.p<1){t.p=Math.min(1,t.p+t.kiir*dt);continue}
+   if(t===m){if(laps()){if(kx||ky){astu(m,Math.abs(kx)>Math.abs(ky)?kx>0?1:3:ky>0?0:2)}lase(m,true);continue}
+    // Waxley: lähim vastane, eelistab mutri lähedal olevat
+    if((m.mõte-=dt)>0)continue;m.mõte=.05;let e=null,b=1e9;for(const w of M.vaen){const q=Math.abs(w.x-m.x)+Math.abs(w.y-m.y)-(w.y>8?6:0);if(q<b){b=q;e=w}}
+    if(!e){if(m.x!==5||m.y!==11){const d=teele(m,(x,y)=>x===5&&y===11);if(d>=0&&!astu(m,d))lase(m,true)}continue}
+    const d=joonel(m,e);if(d>=0){m.d=d;lase(m,true);m.mõte=.12;continue}const u=teele(m,(x,y)=>(x===e.x||y===e.y)&&joonel({x,y},e)>=0);if(u>=0&&!astu(m,u))lase(m,true)}
+   else{if(Math.random()<.5)lase(t);let d=t.d;if(Math.random()<.28||kinni(t.x+SU[d][0],t.y+SU[d][1])){const r=Math.random();d=r<.42?2:r<.75?(t.x<8?1:3):Math.random()*4|0}if(!astu(t,d))lase(t)}}
+  for(let i=M.kuulid.length-1;i>=0;i--){const k=M.kuulid[i];let läbi=false;for(let j=0;j<3&&!läbi;j++){k.x+=SU[k.d][0]*95*dt/3;k.y+=SU[k.d][1]*95*dt/3;const x=Math.floor(k.x/Q),y=Math.floor(k.y/Q);if(x<0||y<0||x>=NX||y>=NY){läbi=true;break}
+    if(M.m[y][x]===1){M.m[y][x]=0;pahv(k.x,k.y,"#c8643c",5);läbi=true}else if(M.m[y][x]===2){pahv(k.x,k.y,"#cfd8e6",3);läbi=true}
+    else if(x===8&&y===12&&!k.oma){läbi=true;pahv(93,137,"#ffd24a",10);if(++M.mutter>=3){pahv(93,137,"#ffd24a",26);M.lõpp=2.4;M.võit=false;M.teade="GAME OVER"}}
+    else for(const t of k.oma?M.vaen:[m]){if(t.surn)continue;const[a,b]=koht(t);if(k.x>a&&k.x<a+Q&&k.y>b&&k.y<b+Q){läbi=true;if(t.kaitse>0)break;pahv(a+5,b+5,t.v||"#ff9a3c",14);if(k.oma){M.vaen.splice(M.vaen.indexOf(t),1);M.punkte+=100;if(laps())piiks([[500,0,.06],[760,.07,.08]],.04)}else if(--M.elud<=0){M.lõpp=2.4;M.võit=false;M.teade="GAME OVER"}else t.surn=1;break}}}
+   if(läbi)M.kuulid.splice(i,1)}
+  if(!M.tulemas&&!M.vaen.length&&!M.lõpp){M.lõpp=2.4;M.võit=true;M.teade="STAGE CLEAR!"}};
+ const tankPilt=(t,v)=>{if(t.surn)return;const[x,y]=koht(t);g.save();g.translate(Math.round(x+Q/2),Math.round(y+Q/2));g.rotate(t.d*PI/2);const r=t.p<1&&time*12%2<1?1:0;k_("#2a2e38",-5,-5,3,10);k_("#2a2e38",2,-5,3,10);for(let i=0;i<3;i++){k_("#8b93a3",-5,-4+i*3+r,3,1);k_("#8b93a3",2,-4+i*3+r,3,1)}k_(v,-3,-4,6,8);k_("#ffffff66",-3,-4,6,2);k_(v,-1,-6,2,5);k_("#0008",-1,-1,2,3);g.restore();if(t.kaitse>0&&time*10%2<1){g.strokeStyle="#9ff";g.strokeRect(Math.round(x)-.5,Math.round(y)-.5,Q+1,Q+1)}};
+ const tankJoon=()=>{k_("#12141c",0,0,LW,LH);for(let y=0;y<NY;y++)for(let x=0;x<NX;x++){const v=M.m[y][x],X=x*Q,Y=y*Q;if(v===1){k_("#a4492a",X,Y,Q,Q);k_("#d97a4e",X,Y+1,5,3);k_("#d97a4e",X+6,Y+1,5,3);k_("#d97a4e",X,Y+5,2,3);k_("#d97a4e",X+3,Y+5,5,3);k_("#d97a4e",X+9,Y+5,2,3)}else if(v===2){k_("#7e8aa0",X,Y,Q,Q);k_("#c9d3e4",X+2,Y+2,Q-4,Q-4);k_("#fff",X+3,Y+3,3,2)}}
+  // kuldne mutter
+  if(M.mutter<3){k_("#ffd24a",90,133,7,9);k_("#ffd24a",88,135,11,5);k_("#12141c",92,136,3,3)}
+  tankPilt(M.mina,"#ff8a2a");for(const t of M.vaen)tankPilt(t,t.v);for(let y=0;y<NY;y++)for(let x=0;x<NX;x++)if(M.m[y][x]===3){const X=x*Q,Y=y*Q;k_("#2c8a4a",X,Y,Q,Q);k_("#4fc46e",X+1,Y+1,3,3);k_("#4fc46e",X+6,Y+3,3,3);k_("#1d6636",X+3,Y+7,4,3)}
+  for(const q of M.kuulid)k_(q.oma?"#ffe14a":"#fff",q.x-1,q.y-1,3,3);puffJoon();k_("#3a3f56",187,0,69,LH);t_(221,16,"TANK",13,"#ffd24a","center");t_(221,28,"YARD",13,"#ffd24a","center");t_(221,46,String(M.punkte).padStart(5,"0"),11,"#fff","center");for(let i=0;i<M.tulemas+M.vaen.length&&i<18;i++)k_("#ff5d5d",197+i%6*8,54+(i/6|0)*8,6,6);for(let i=0;i<M.elud;i++)k_("#ff8a2a",202+i*14,92,10,10);t_(221,120,"STAGE "+M.tase,10,"#9fb0d8","center");t_(221,136,laps()?"YOU PLAY!":"WAXLEY",10,laps()&&time*4%2<1?"#7dff9a":"#ff9a3c","center");
+  if(M.tt>0||M.lõpp>0){k_("#000b",28,56,131,26);t_(93,74,M.teade,15,M.lõpp>0&&!M.võit?"#ff7a7a":"#ffe14a","center")}};
+
+ // --- 2. jooksumäng: robot jookseb, hüppab ja laseb ---
+ let J_=null;const MAA=118,ROBO={x:60,w:9,h:14};
+ const uusJooks=(tase=1,punkte=0)=>{const augud=[],lauad=[],vaen=[];let x=230;const pikk=1500+tase*200;while(x<pikk-240){const r=Math.random();if(r<.4){const w=juhus(18,30);augud.push([x,x+w]);x+=w+juhus(60,110)}else{if(r<.75)lauad.push([x,x+juhus(46,80),juhus(80,92)]);vaen.push(uusV(x+juhus(10,40)));x+=juhus(70,130)}if(Math.random()<.35)vaen.push({liik:"droon",x:x+30,y:juhus(46,66),e:1,l:1,f:Math.random()*6})}
+  J_={x:40,y:MAA,vy:0,maas:true,augud,lauad,vaen,k:[],vk:[],lae:0,elud:3,kaitse:1.5,pikk,punkte,tase,boss:{x:pikk+70,e:16+tase*4,E:16+tase*4,l:1,v:0},lõpp:0,teade:"MISSION "+tase,tt:1.6,relv:1}};
+ const uusV=x=>Math.random()<.3?{liik:"torn",x,y:MAA,e:3,l:1}:{liik:"robot",x,y:MAA,e:1,l:juhus(.6,1.6)};
+ const maa_=(x,y)=>{for(const[a,b,h]of J_.lauad)if(x>a-3&&x<b+3&&y<=h+3)return h;for(const[a,b]of J_.augud)if(x>a&&x<b)return 300;return MAA};
+ const pihta=()=>{const q=J_;if(q.kaitse>0||q.lõpp>0)return;pahv(q.x,q.y-8,"#ff9a3c",16);q.kaitse=2;q.vy=-90;q.maas=false;if(--q.elud<=0){q.lõpp=2.4;q.võit=false;q.teade="GAME OVER"}};
+ const jooksSamm=dt=>{if(!J_)uusJooks();const q=J_;if(q.tt>0)q.tt-=dt;puffSamm(dt);if(q.lõpp>0){if((q.lõpp-=dt)<=0)q.võit?uusJooks(q.tase+1,q.punkte):uusJooks();return}if(q.kaitse>0)q.kaitse-=dt;
+  const bossil=q.x>q.pikk-95;let vx=0,hüppa=false,üles_=false;
+  if(laps()){vx=kx*66;hüppa=ky>.45;üles_=ky>.2}
+  else{vx=bossil?(q.x<q.pikk-60?40:0):58;const ees=maa_(q.x+15,q.y)>200||maa_(q.x+8,q.y)>200;hüppa=ees||q.vk.some(k=>k.vx<0&&k.x-q.x>0&&k.x-q.x<24&&Math.abs(k.y-(q.y-7))<9)||q.vaen.some(v=>v.liik!=="droon"&&v.x-q.x>0&&v.x-q.x<17&&q.y>MAA-4);üles_=q.vaen.some(v=>v.liik==="droon"&&v.x-q.x>5&&v.x-q.x<80)}
+  q.vx=vx;q.x=Math.max(20,Math.min(q.pikk-22,q.x+vx*dt));if(hüppa&&q.maas){q.vy=-152;q.maas=false;if(laps())piiks([[380,0,.06],[560,.05,.06]],.03)}
+  const y0=q.y;q.vy+=400*dt;q.y+=q.vy*dt;const h=maa_(q.x,y0);if(q.vy>=0&&q.y>=h){q.y=h;q.vy=0;q.maas=true}else q.maas=false;if(q.y>170){pihta();q.kaitse=2;for(const[a,b]of q.augud)if(q.x>a-4&&q.x<b+4)q.x=b+12;q.y=40;q.vy=0}
+  q.üles=üles_;if((q.lae-=dt)<0){q.lae=.2;const l=üles_?[-.62,-.45,-.8]:[0,-.16,.16];for(const a of l.slice(0,q.tase>1||bossil?3:1))q.k.push({x:q.x+7,y:q.y-8,vx:170*c(a),vy:170*s(a),t:1})}
+  const kaam=Math.max(0,Math.min(q.pikk-LW+100,q.x-ROBO.x));q.kaam=q.kaam==null?kaam:q.kaam+(kaam-q.kaam)*Math.min(1,dt*6);
+  for(const v of q.vaen){if(v.x>q.kaam+LW+10||v.x<q.kaam-20)continue;if(v.liik==="robot"){v.x-=24*dt;if(maa_(v.x-3,MAA)>200)v.x+=24*dt}if(v.liik==="droon"){v.f+=dt*3;v.x-=16*dt}if((v.l-=dt)<0&&v.x>q.x+20){v.l=juhus(1.4,2.6);const dy=q.y-8-(v.liik==="droon"?v.y:v.y-9),d=v.x-q.x;q.vk.push(v.liik==="robot"?{x:v.x-6,y:v.y-8,vx:-78,vy:0}:{x:v.x-6,y:v.liik==="droon"?v.y:v.y-10,vx:-72,vy:Math.max(-40,Math.min(50,dy/d*72))})}if(Math.abs(v.x-q.x)<9&&Math.abs((v.liik==="droon"?v.y:v.y-7)-(q.y-7))<11)pihta()}
+  const B=q.boss;if(bossil&&B.e>0){B.v+=dt;if((B.l-=dt)<0){B.l=1.15;for(const a of[-.25,.05])q.vk.push({x:q.pikk+22,y:78+s(B.v*1.5)*16,vx:-80,vy:80*(a+.3)*(B.l>1.1&&a>0?1:.6)})}}
+  for(const l of[q.k,q.vk])for(let i=l.length-1;i>=0;i--){const k=l[i];k.x+=k.vx*dt;k.y+=k.vy*dt;let ära=k.x>q.kaam+LW+6||k.x<q.kaam-6||k.y<0||k.y>MAA+1;
+    if(!ära&&l===q.k){const v=q.vaen.find(v=>Math.abs(v.x-k.x)<8&&Math.abs((v.liik==="droon"?v.y:v.y-8)-k.y)<9);if(v){ära=true;if(--v.e<=0){pahv(v.x,v.liik==="droon"?v.y:v.y-8,"#ff7a4a",14);q.vaen.splice(q.vaen.indexOf(v),1);q.punkte+=100;if(laps())piiks([[500,0,.06],[760,.07,.08]],.04)}else pahv(k.x,k.y,"#fff",3)}else if(k.x>q.pikk+24&&B.e>0){ära=true;pahv(k.x,k.y,"#ffd24a",2);if(--B.e<=0){for(let j=0;j<5;j++)pahv(q.pikk+45+juhus(-20,20),80+juhus(-25,25),rnd(VIKER_),14);q.punkte+=1000;q.lõpp=3;q.võit=true;q.teade="YOU WIN!"}}}
+    else if(!ära&&Math.abs(k.x-q.x)<5&&k.y>q.y-14&&k.y<q.y){ära=true;pihta()}if(ära)l.splice(i,1)}};
+ const VIKER_=["#ff4d4d","#ff9a3c","#ffe14a","#57d36b","#4aa8ff","#a46bff"];
+ const jooksJoon=()=>{const q=J_,X=q.kaam||0,gr=g.createLinearGradient(0,0,0,LH);gr.addColorStop(0,"#1b1140");gr.addColorStop(.55,"#6a2a78");gr.addColorStop(.85,"#f08a5c");g.fillStyle=gr;g.fillRect(0,0,LW,LH);k_("#ffd98a",180,42,24,24);k_("#ffd98a",176,46,32,16);
+  for(const[v,b,p,w]of[["#3d1f63",84,.15,64],["#2a1748",98,.35,42]])for(let i=-1;i<9;i++){const x=i*w-(X*p)%w;g.fillStyle=v;g.beginPath();g.moveTo(x,MAA);g.lineTo(x+w*.5,b-(i*7%13));g.lineTo(x+w,MAA);g.fill()}
+  for(let i=-1;i<8;i++){const x=i*46-(X*.6)%46;k_("#173a35",x+9,86,3,MAA-86);k_("#1f5a48",x+2,82,17,6);k_("#1f5a48",x+5,76,11,7)}
+  k_("#6b3f2a",0,MAA,LW,LH-MAA);k_("#57b368",0,MAA,LW,4);for(let i=0;i<18;i++)k_("#8a5a3a",i*16-X%16,MAA+9+(i%2)*7,7,3);for(const[a,b]of q.augud){k_("#140c2c",a-X,MAA,b-a,LH-MAA);k_("#3aa0ff",a-X,LH-8+s(time*4)*1,b-a,9)}
+  for(const[a,b,h]of q.lauad){k_("#57b368",a-X,h,b-a,3);k_("#7a4a30",a-X,h+3,b-a,5)}
+  for(const v of q.vaen){const x=v.x-X;if(x<-15||x>LW+15)continue;if(v.liik==="droon"){const y=v.y+s(v.f)*3;k_("#d04a5a",x-6,y-3,12,6);k_("#fff",x-4,y-1,3,2);k_("#cfd8e6",x-8,y-6+(time*20%2|0),16,1)}else if(v.liik==="torn"){k_("#59627a",x-8,v.y-7,16,7);k_("#8b95ad",x-5,v.y-13,10,7);k_("#30364a",x-13,v.y-11,9,3);k_("#ff5d5d",x-1,v.y-11,3,3)}else{const l=time*8%2|0;k_("#7a4ad0",x-4,v.y-10,8,6);k_("#b98cff",x-4,v.y-15,8,5);k_("#ff5d5d",x-3,v.y-13,3,2);k_("#30364a",x-10,v.y-9,7,2);k_("#30364a",x-3+l,v.y-4,2,4);k_("#30364a",x+1-l,v.y-4,2,4)}}
+  if(q.pikk-X<LW+60){const x=q.pikk-X,B=q.boss,e=B.e>0;k_("#4a5068",x+26,38,90,MAA-38);k_("#6a7290",x+26,38,90,5);for(let i=0;i<4;i++)k_("#363b50",x+32+i*20,50,12,MAA-56);if(e){const y=78+s(B.v*1.5)*16;k_("#30364a",x+14,y-5,20,10);k_("#ff9a3c",x+12,y-3,4,6);k_(time*6%2<1?"#ff5d5d":"#ffd24a",x+36,y-7,14,14);k_("#0008",60,8,136,8);k_("#ff5d5d",61,9,134*B.e/B.E,6)}else k_("#140c2c",x+30,60,40,40)}
+  if(!(q.kaitse>0&&time*14%2<1)){const x=q.x-X,y=q.y,l=q.maas&&Math.abs(q.vx)>5?time*10%2|0:0;k_("#17181a",x-4+l*2,y-4,3,4);k_("#17181a",x+2-l*2,y-4,3,4);k_("#f6f0e4",x-4,y-9,8,6);k_("#ff8a2a",x-5,y-10,10,2);k_("#f6f0e4",x-5,y-17,11,8);k_("#14212b",x-1,y-15,7,4);k_("#7fe8ff",x+1,y-14,1,2);k_("#7fe8ff",x+4,y-14,1,2);k_("#57d36b",x-1,y-20,3,3);if(q.üles)k_("#a46bff",x+4,y-13,3,6),k_("#a46bff",x+6,y-16,3,5);else k_("#a46bff",x+3,y-9,9,3)}
+  for(const k of q.k){k_("#ffe14a",k.x-X-2,k.y-1,4,3)}for(const k of q.vk)k_("#ff7aa8",k.x-X-2,k.y-2,4,4);puffJoon(X);
+  for(let i=0;i<q.elud;i++)k_("#ff8a2a",6+i*10,6,7,7);t_(LW-6,14,String(q.punkte).padStart(5,"0"),11,"#fff","right");t_(6,LH-5,"BOLT SQUAD 2",10,"#ffd24a");t_(LW-6,LH-5,laps()?"YOU PLAY!":"WAXLEY",10,laps()&&time*4%2<1?"#7dff9a":"#ffd0a0","right");
+  if(q.tt>0||q.lõpp>0){k_("#000b",62,52,132,26);t_(128,70,q.teade,15,q.lõpp>0&&!q.võit?"#ff7a7a":"#ffe14a","center")}};
+
+ // --- konsool: lilla, kaks kumerat külge, vahel must, serval RGB valgus. Seisab teleka kõrval madalal kapil ---
+ const mat=(v,q={})=>new T.MeshStandardMaterial({color:v,roughness:.35,...q}),o_=new T.Group(),lisa=(k,m,x,y,z,ry=0,vanem=o_)=>{const o=new T.Mesh(k,m);o.position.set(x,y,z);o.rotation.y=ry;o.castShadow=true;vanem.add(o);return o};
+ const lilla=mat("#8b4be0"),must=mat("#14131c",{roughness:.2}),RGB=[...Array(9)].map(()=>new T.MeshStandardMaterial({color:"#111",emissive:"#fff",emissiveIntensity:1.6}));
+ lisa(new T.BoxGeometry(.5,.36,.42),mat("#7a4a2a",{roughness:.7}),0,.18,0);lisa(new T.BoxGeometry(.54,.04,.46),mat("#8f5a35",{roughness:.7}),0,.38,0);
+ const K=new T.Group();K.position.set(0,.4,0);K.rotation.y=-.3;o_.add(K);lisa(new T.CylinderGeometry(.11,.12,.02,28),must,0,.01,0,0,K);
+ {const f=new T.Shape();f.moveTo(-.15,0);f.quadraticCurveTo(-.19,.22,-.165,.46);f.quadraticCurveTo(0,.5,.175,.44);f.quadraticCurveTo(.15,.2,.16,.0);f.closePath();const k=new T.ExtrudeGeometry(f,{depth:.014,bevelEnabled:true,bevelSize:.008,bevelThickness:.008,bevelSegments:3,curveSegments:16});k.rotateY(PI/2);for(const q of[-1,1]){const o=lisa(k,lilla,.062*q-.007,.02,0,0,K);o.rotation.z=-.05*q}lisa(new T.BoxGeometry(.085,.42,.29),must,0,.235,0,0,K);RGB.forEach((m,i)=>{for(const q of[-1,1])lisa(new T.BoxGeometry(.012,.043,.012),m,.041*q,.055+i*.046,.148,0,K)})}
+ const PX=-3.93,PY=5.62;o_.position.set(PX,.05,-PY);S.add(o_);lisatak.push([PX-.27,PY-.23,PX+.27,PY+.23]);
+ const valgus=KERGE?null:new T.PointLight("#a46bff",.8,1.8,2);if(valgus){valgus.position.set(PX,.75,-PY+.45);S.add(valgus)}
+ const rgbSamm=()=>{const mängib=!!mang_();RGB.forEach((m,i)=>m.emissive.setHSL(((time*(mängib?.45:.12)+i*.085)%1+1)%1,1,.55));if(valgus)valgus.color.setHSL((time*(mängib?.45:.12))%1,1,.6)};
+
+ // --- tegevus: Waxley istub diivanile, pult käes, ja mängib. Mängud vahelduvad ---
+ const MÄNGUD=[[tankSamm,tankJoon,["They will not get my golden nut!","Left, left, shoot. I trained for this.","Bricks are only a suggestion."]],[jooksSamm,jooksJoon,["Jump! No, the other jump!","That robot looks like my boss.","One more try. I said that an hour ago."]]];let nr=Math.random()*2|0,oli=false,joonT=0,jututas=0;
+ const mang_=()=>ise.on&&ise.nimi==="play_console"&&ise.faas==="tee"&&ise.sammud[ise.i]?.mäng;
+ const kaug={siht:[-5,4.2],koht:[-4.6,1.75,5.2]},ligi={siht:[-5.12,5.5,1.02],get koht(){const k=innerWidth/innerHeight;return k<1?[-5.15,2.4,2.05]:[-5.0,3.15,1.42]}};
+ ESE.play_console=()=>{nr=1-nr;const q={iste:ISTE.diivan,tee:"teler",ese:"pult",mäng:1};return[{mine:[-4.75,3.38],vaata:[-4.75,4.4],kaam:kaug,aeg:5,...q},{kaam:ligi,aeg:55,...q},{kaam:kaug,aeg:4,...q}]};SILT.play_console="playing video games";
+ const pult=ASJAD.pult,pultV=pult.material.color.clone();
+ const mänguSamm=dt=>{rgbSamm();const on=!!mang_();if(on!==oli){document.body.classList.toggle("mangib",on);oli=on;pult.scale.set(...(on?[4,1.6,.75]:[1,1,1]));pult.material.color.copy(on?new T.Color("#8b4be0"):pultV);if(on){jututas=1.2;lapsT=0;joonT=1}else{tvPime();lapsT=0}}if(!on)return;
+  if(kx||ky)lapsT=5;else lapsT-=dt;const[samm_,joon,jutt]=MÄNGUD[nr];for(let a=Math.min(dt,.1);a>0;a-=.034)samm_(Math.min(a,.034));if(laps()&&ise.i===1)ise.t=Math.min(ise.t,30);
+  if((jututas-=dt)<0){jututas=22;if(ise.i!==1)ytle(rnd(jutt))}if((joonT+=dt)<.032)return;joonT=0;joon();g2.imageSmoothingEnabled=false;g2.drawImage(lõu,0,0,512,288);tvT.needsUpdate=true};
+
+ // --- maalimine: iga kord uus pilt, teema, värvid ja koostis Waxley enda valida ---
+ const ML=document.createElement("canvas");let viimT="",maaliNr=null,mnr=1000;
+ const TAEVAD=[["#16245c","#6a8be0","#f7e9c8"],["#ff8f6b","#ffd08a","#fff3cf"],["#0d1b3f","#1f7a7a","#8ff0c0"],["#7fc8ff","#d6f0ff","#ffffff"],["#4b2a7a","#e06aa8","#ffd2a0"],["#ffe08a","#ffb0c8","#c8f0ff"]];
+ const maali=()=>{ML.width=800;ML.height=620;const x=ML.getContext("2d"),R_=juhus,P=rnd(TAEVAD),V=()=>rnd(["#ff5d5d","#ff9a3c","#ffd23f","#57b368","#4aa8ff","#8a5cf0","#ff7fb8","#2ab7a9"]),ring_=(v,X,Y,a,b=a)=>{x.fillStyle=v;x.beginPath();x.ellipse(X,Y,a,b,0,0,2*PI);x.fill()},kuju=(v,...p)=>{x.fillStyle=v;x.beginPath();p.forEach((q,i)=>i?x.lineTo(...q):x.moveTo(...q));x.fill()},ümar=(v,X,Y,w,h,r)=>{x.fillStyle=v;x.beginPath();x.roundRect(X,Y,w,h,r);x.fill()};
+  const taust=(maa="#eef4fb")=>{const q=x.createLinearGradient(0,0,0,470);P.forEach((v,i)=>q.addColorStop(i/2,v));x.fillStyle=q;x.fillRect(0,0,800,620);const kx_=R_(120,680),k=R_(38,66);ring_("#ffffff40",kx_,R_(90,150),k*1.5);ring_(rnd(["#fff6d0","#ffe27a","#ffffff"]),kx_,120,k);for(const[v,h]of[["#ffffff55",330],["#00000022",380]]){x.fillStyle=v;x.beginPath();x.moveTo(0,620);const f=R_(0,6),b=R_(70,120);for(let i=0;i<=800;i+=20)x.lineTo(i,h+45*s(i/b+f)+18*s(i/41+f));x.lineTo(800,620);x.fill()}x.fillStyle=maa;x.beginPath();x.moveTo(0,620);const f=R_(0,6);for(let i=0;i<=800;i+=20)x.lineTo(i,440+14*s(i/130+f));x.lineTo(800,620);x.fill()},puu=(X,Y,k)=>{ümar("#7a4a2a",X-7*k,Y-24*k,14*k,30*k,4);const v=rnd(["#2f8f4e","#3aa58a","#4b6fd0","#b04a9a"]);for(let i=0;i<3;i++)kuju(v,[X-(58-i*13)*k,Y-(20+i*42)*k],[X+(58-i*13)*k,Y-(20+i*42)*k],[X,Y-(105+i*42)*k])};
+  const auto=(X,Y,k,v)=>{ümar(v,X-150*k,Y-52*k,300*k,56*k,24*k);kuju(v,[X-80*k,Y-48*k],[X-42*k,Y-100*k],[X+52*k,Y-100*k],[X+98*k,Y-48*k]);kuju("#cfefff",[X-60*k,Y-52*k],[X-34*k,Y-90*k],[X+2*k,Y-90*k],[X+2*k,Y-52*k]);kuju("#cfefff",[X+12*k,Y-52*k],[X+12*k,Y-90*k],[X+46*k,Y-90*k],[X+76*k,Y-52*k]);for(const d of[-88,90]){ring_("#20232b",X+d*k,Y+4*k,34*k);ring_("#dfe6f2",X+d*k,Y+4*k,16*k)}ring_("#fff3a0",X+142*k,Y-32*k,9*k)};
+  const robot=(X,Y,k,v)=>{ümar(v,X-52*k,Y-90*k,104*k,96*k,44*k);ümar("#ee7236",X-58*k,Y-104*k,116*k,26*k,13*k);ümar(v,X-78*k,Y-232*k,156*k,132*k,44*k);ümar("#14212b",X-60*k,Y-206*k,120*k,82*k,28*k);for(const d of[-26,26])ring_("#7fe8ff",X+d*k,Y-168*k,10*k,15*k);x.strokeStyle="#7fe8ff";x.lineWidth=5*k;x.beginPath();x.arc(X,Y-150*k,15*k,.3,PI-.3);x.stroke();ümar("#30343e",X-3*k,Y-268*k,6*k,38*k,2);ring_("#57b368",X-17*k,Y-270*k,18*k,8*k);ring_("#57b368",X+17*k,Y-270*k,18*k,8*k);ümar("#20232b",X-44*k,Y,34*k,18*k,8*k);ümar("#20232b",X+10*k,Y,34*k,18*k,8*k)};
+  const pea=(X,Y,k,v,kass)=>{for(const d of[-1,1])kuju(v,[X+d*92*k,Y-28*k],[X+d*(kass?80:74)*k,Y-150*k],[X+d*22*k,Y-82*k]);ring_(v,X,Y,104*k,96*k);if(!kass){ring_("#fff",X,Y+34*k,56*k,48*k)}for(const d of[-1,1]){ring_(kass?"#c9e23a":"#6fc3ff",X+d*40*k,Y-14*k,kass?20*k:16*k,20*k);ring_("#111",X+d*40*k,Y-14*k,kass?6*k:9*k,kass?17*k:12*k)}ring_(kass?"#ff9ab0":"#1b1b20",X,Y+22*k,14*k,10*k);x.strokeStyle=kass?"#eee":"#1b1b20";x.lineWidth=4*k;for(const d of[-1,1]){x.beginPath();x.arc(X+d*14*k,Y+34*k,14*k,.2,PI-.2);x.stroke();if(kass)for(const e of[-8,8]){x.beginPath();x.moveTo(X+d*40*k,Y+30*k);x.lineTo(X+d*130*k,Y+30*k+e*k*1.6);x.stroke()}}};
+  const T_={
+   car:["Sunday Drive",()=>{taust();for(let i=0;i<5;i++)puu(R_(40,760),R_(420,460),R_(.6,1.1));auto(R_(300,500),540,R_(1.1,1.5),V())}],
+   dog:["Good Boy",()=>{taust();puu(110,450,1);puu(700,460,1.2);pea(400,370,1.65,rnd(["#e9edf4","#aeb8cc","#ffd9a0"]))}],
+   cat:["She Knows",()=>{taust(rnd(["#f0b0c8","#ffe08a","#cfe8ff"]));pea(400,370,1.65,rnd(["#1b1c24","#3a2f5c","#e8864a"]),true)}],
+   me:["Me, Probably",()=>{taust();for(let i=0;i<3;i++)puu(R_(40,240)+i%2*450,R_(430,470),1);robot(400,560,1.55,rnd(["#f6f0e4","#ffd6e8","#d6ecff"]))}],
+   duck:["The Big Duck",()=>{taust("#6fc3ff");const k="#ffd21f";ring_("#ffffff66",400,560,280,34);ring_(k,390,460,200,120);kuju(k,[560,440],[660,340],[600,500]);ring_(k,270,300,104);ring_("#111",240,280,14);ring_("#fff",236,275,5);kuju("#ff8a1f",[180,290],[80,320],[180,346]);ring_("#ffbf00",430,460,110,62)}],
+   rocket:["To The Moon Shop",()=>{x.fillStyle="#141338";x.fillRect(0,0,800,620);for(let i=0;i<90;i++)ring_("#fff",R_(0,800),R_(0,620),R_(1,4));ring_(V(),650,130,80);ring_("#ffffff55",630,110,30);x.save();x.translate(380,330);x.rotate(R_(.15,.6));kuju("#ffb02e",[-40,170],[0,290],[40,170]);kuju("#fff3a0",[-20,170],[0,235],[20,170]);const v=V();kuju(v,[-60,60],[-125,185],[-50,165]);kuju(v,[60,60],[125,185],[50,165]);ring_("#f3f6fb",0,20,72,165);kuju(v,[-52,-92],[0,-190],[52,-92]);ring_("#30406a",0,-10,34);ring_("#8fe0ff",0,-10,24);x.restore()}],
+   house:["Home, Warm",()=>{taust();puu(120,470,1.3);puu(690,480,1.5);ümar(rnd(["#ffe3b0","#ffd0d0","#d8ecff"]),240,330,320,210,8);kuju(V(),[205,340],[400,180],[595,340]);ümar(V(),372,430,64,110,8);for(const d of[270,470]){ümar("#ffcf5a",d,375,62,58,6);ümar("#8a5a35",d+28,375,6,58,0);ümar("#8a5a35",d,401,62,6,0)}for(let i=0;i<4;i++)ring_("#ffffff88",505+i*16,170-i*32,16+i*7)}],
+   flowers:["Spring, Please",()=>{taust("#9adf8a");for(let i=0;i<13;i++){const X=50+i*58+R_(-14,14),Y=R_(330,470),v=V();x.strokeStyle="#3c9a52";x.lineWidth=9;x.beginPath();x.moveTo(X,600);x.quadraticCurveTo(X+R_(-30,30),500,X,Y);x.stroke();for(let j=0;j<7;j++)ring_(v,X+34*c(j*.9),Y+34*s(j*.9),20);ring_("#ffe27a",X,Y,20)}}],
+   balloons:["Too Many Balloons",()=>{taust();for(let i=0;i<11;i++){const X=R_(80,720),Y=R_(80,360),v=V();x.strokeStyle="#ffffffaa";x.lineWidth=3;x.beginPath();x.moveTo(X,Y+50);x.quadraticCurveTo(X+20,470,400,530);x.stroke();ring_(v,X,Y,44,54);ring_("#ffffff77",X-14,Y-18,10,15)}robot(400,600,.62,"#f6f0e4")}],
+   swirl:["Swirl Mark",()=>{x.fillStyle=P[0];x.fillRect(0,0,800,620);const X=R_(250,550),Y=R_(220,400);x.lineCap="round";for(let i=0;i<34;i++){x.strokeStyle=V()+"dd";x.lineWidth=R_(8,30);x.beginPath();const r=20+i*15,a=R_(0,6);x.arc(X+R_(-8,8),Y+R_(-8,8),r,a,a+R_(1.2,4));x.stroke()}}],
+   talvin:["Talvin At Night",()=>{taust();let X=30;while(X<740){const w=R_(70,110),h=R_(120,220),v=V();ümar(v,X,500-h,w,h+20,4);kuju(rnd(["#a8432e","#5a3f6a","#2f6a6a"]),[X-8,502-h],[X+w/2,440-h],[X+w+8,502-h]);for(let i=0;i<2;i++)for(let j=0;j<3;j++)if(500-h+22+j*48<480)ümar("#ffe08a",X+13+i*(w/2),500-h+18+j*48,20,28,4);X+=w+6}const t=R_(200,560);ümar("#d9d3c4",t,200,64,320,4);kuju("#3a8a86",[t-10,204],[t+32,40],[t+74,204])}]};
+  const n=rnd(Object.keys(T_).filter(q=>q!==viimT));viimT=n;T_[n][1]();
+  // pintslijooned ja lõuendi tekstuur
+  x.globalAlpha=.09;x.lineCap="round";for(let i=0;i<520;i++){x.strokeStyle=i%2?"#fff":"#223";x.lineWidth=R_(2,9);const X=R_(-20,800),Y=R_(0,620),a=R_(-.4,.4);x.beginPath();x.moveTo(X,Y);x.lineTo(X+60*c(a),Y+60*s(a));x.stroke()}x.globalAlpha=1;x.fillStyle="#fff";x.font="italic 700 30px Georgia,serif";x.textAlign="right";x.strokeStyle="#0006";x.lineWidth=4;x.strokeText("Waxley",778,600);x.fillText("Waxley",778,600);return T_[n][0]};
+ const vana=ESE.paint,mkaam={siht:[MOLB.x,MOLB.y-.05,.92],koht:[MOLB.x+.75,MOLB.y-1.75,1.55]};ESE.paint=()=>vana().map((q,i)=>i?{...q,kaam:mkaam}:q);let nimi="";
+ const maaliJälg=()=>{const on=ise.on&&ise.nimi==="paint";if(!on){maaliNr=null;return}if(maaliNr!==ise.nr){maaliNr=ise.nr;nimi=maali();pilt.img=ML;pilt.nr=pilt.inr=++mnr;pilt.f=0}else if(nimi&&ise.i===2&&ise.faas==="tee"){ytle("I call it: "+nimi+".");nimi=""}};
+ return{samm(dt){mänguSamm(dt);maaliJälg()},maali,ML,vali:n=>nr=1-n,tank:()=>M,jooks:()=>J_,laps,lõu,mängud:MÄNGUD}})();
+
  yl=ylNr();
  // --- kaamera lapse käes: hoiab ise selja taha, sõrmega saab ringi vaadata ---
  // kaardilt vaatamisväärsuse juurde: esimesed sekundid kaugemalt, et kogu hoone oleks näha; kangi puudutus lõpetab
@@ -2208,14 +2336,14 @@ if(LIVE){document.body.classList.add("live");document.title="Waxley live";const 
   if(MANG.tegu&&ise.nimi!==MANG.tegu){const n=MANG.tegu;MANG.tegu=null;setIse(false);puudus();kaamT=0;sund(n);if(n==="m_tants"&&Math.hypot(me.x-SUUR.X0-155,me.y-SUUR.Y0+29)<16)sund("m_tants_laval")}
   if(ise.on&&!MANG.tegu&&me.x>176&&ise.nimi!=="m_linn"&&ise.nimi!=="drive_coupe"&&!drive)SUUR.jaluta();if(MANG.kaib)kohtSamm();
   if(!MANG.tegu&&!ise.on&&(jõude>JOUDE||!MANG.kaib)&&$("m_paneel").hidden&&$("m_kapp").hidden){const eemal=drive||vabaRatas();if(eemal)must(()=>{maha();setIse(true)});else setIse(true)}
-  window.__jala=!ise.on;AV.samm(dt);kaamera(dt);poldid(dt);if(MANG.kaib)ylSamm(dt);MUDEL.lambid(dt);MUDEL.varjud();GARAAZ.lagi.visible=katus.visible;
+  window.__jala=!ise.on;AV.samm(dt);KONSOOL.samm(dt);kaamera(dt);poldid(dt);if(MANG.kaib)ylSamm(dt);MUDEL.lambid(dt);MUDEL.varjud();GARAAZ.lagi.visible=katus.visible;
   if(mootor){const r=!ise.on&&(drive||vabaRatas()),v=Math.abs(drive?au.v:vabaRatas()?MOTO.m.v:0),f=(drive?42:58)+v*(drive?9:13);const t=H.currentTime;mootor.o.frequency.setTargetAtTime(f,t,.08);mootor.o2.frequency.setTargetAtTime(f/2,t,.08);mootor.f.frequency.setTargetAtTime(200+v*45,t,.1);mootor.g.gain.setTargetAtTime(r&&mälu.heli?.035+Math.min(.03,v*.004):0,t,.15)}
   for(const q of nupud)q.b.classList.toggle("on",!!q.on?.());$("m_nupud").style.opacity=MANG.tegu?.35:1;$("m_stopp").hidden=!MANG.tegu;$("m_ime").hidden=!vabaRatas();$("m_kang").style.opacity=MANG.tegu?.35:1;
   const isek=ise.on&&!MANG.tegu&&MANG.kaib;$("m_ootel").hidden=!isek;if(isek){const k="🤖 "+L("Waxley is on his own. Touch the stick to play!","Waxley elab ise. Puuduta kangi ja mängi!");if(k!==kiri)$("m_ootel").textContent=kiri=k}
   const r=ruum(),k=(mälu.keel==="et"?KOHANIMI[r]||r:r);if(k!==mkiri)$("m_koht").textContent=mkiri=k};
  MANG.alga=async()=>{await edeneb(94);pane(["aquarium"]);MUDEL.kupee(VARVID[mälu.varv]?.[0]||VARVID[0][0]);$("m_buff").textContent=mälu.buff;keel();setIse(true);R.compile(S,C);await edeneb(100);$("m_laeb").hidden=true;$("m_algus").querySelector(".riba").hidden=true;$("m_start").hidden=false;$("m_algus").classList.add("klaas");
   $("m_start").onclick=()=>{$("m_algus").classList.add("kadus");setTimeout(()=>$("m_algus").remove(),700);$("m_ui").hidden=false;MANG.kaib=true;puudus();heliAlgus();uusLugu_();setIse(false);kaamT=0;setFar(false);if(PUUDE)document.documentElement.requestFullscreen?.().then(()=>screen.orientation?.lock?.("landscape").catch(()=>{})).catch(()=>{})}};
- window.__mang=MANG;Object.assign(MANG,{AV,leiaTeed:(x,y)=>leiaTee(KODU[0],KODU[1],x,y),LOOMAD,SUUR,SUURI,VAAT,hit,me,au,ise,setDrive,drive:()=>drive,R,S,C,O,LIIKLUS,LINN,MOTO,GARAAZ,ruum,leiaTee,TIPP,TAPP,kask,mine,KOHAD,YL,mälu,moto,lopeta,puudus,kang:(x,y)=>{kx=x;ky=y;if(x||y)vota()},viimane:v=>viimane=v,sund,yl:()=>[yl.en,loend],vabaKoht})}
+ window.__mang=MANG;Object.assign(MANG,{AV,KONSOOL,leiaTeed:(x,y)=>leiaTee(KODU[0],KODU[1],x,y),LOOMAD,SUUR,SUURI,VAAT,hit,me,au,ise,setDrive,drive:()=>drive,R,S,C,O,LIIKLUS,LINN,MOTO,GARAAZ,ruum,leiaTee,TIPP,TAPP,kask,mine,KOHAD,YL,mälu,moto,lopeta,puudus,kang:(x,y)=>{kx=x;ky=y;if(x||y)vota()},viimane:v=>viimane=v,sund,yl:()=>[yl.en,loend],vabaKoht})}
 
  place();setFar(false);await MANG.alga();window.__w={ise,RATAS,pane,parkis,alusta,ESE,LIIGUTUS,leiaTee,setIse,ytle,RING,robo,LOOMAD,me,au,tick,setDrive,setRoof,setFar,keys,hit,go:(x,y)=>goal=[x,y],VALGUS,render:()=>{O.update();VALGUS.joonista()},names:kids.map(k=>k[0].name),cam:look};
 },e=>{$("m_laeb").textContent="The world could not be loaded";$("koht").textContent="The world could not be loaded";$("abi").textContent="Try opening the page again."});
