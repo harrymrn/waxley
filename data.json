@@ -71,6 +71,31 @@
  },
  "stories": [
   {
+   "date": "2026-12-25",
+   "title": "A copper helmet and an ice cream",
+   "text": "The new lamp lit up something shiny on the sea floor: the bell Talvin lost in 1907. Waxley borrowed a diving suit that weighs more than he does and got a lift from a whale. Then he took a day off and carried an ice cream to the end of the Pärnu mole. You may make a wish out there. Waxley wished for one more day off."
+  },
+  {
+   "date": "2026-12-25",
+   "title": "Box 7741 gets there",
+   "text": "Box 7741 finally got a real address: the old lighthouse, before sunrise. Waxley carried it, because nobody else dared. He flew out of a cannon, crossed the harbour on a tugboat and stomped the Big Grump three times. Inside was the spare lamp for the lighthouse. That is why the box was warm."
+  },
+  {
+   "date": "2026-12-25",
+   "title": "The road to Talvin",
+   "text": "The blue coupe would not start, and Tipp and Täpp were already in Talvin. So Waxley walked. Grumpy parcels blocked the way and somehow knew him from work. He rode a roller coaster, a sled and the roof of a tram, and nobody asked for a ticket. Tipp and Täpp had saved him a spot under the tree on Town Hall Square."
+  },
+  {
+   "date": "2026-12-25",
+   "title": "The detailing garage",
+   "text": "The garage got a black and orange floor, honeycomb lights on the ceiling and a wall with a glowing sign that says Waxley Detailing. Waxley counted all the bottles, polishing pads and microfiber towels, and then counted them again to be safe. A test panel on the wall has scratches on one half and none on the other. Waxley refuses to look at the scratched half. Tipp learned that a wash bucket is not a water bowl."
+  },
+  {
+   "date": "2026-12-25",
+   "title": "The motorcycle",
+   "text": "On Christmas morning a blue motorcycle stood in the garage: a Tormi T-09 with blue wheels, exactly Waxley's size. Waxley put on a striped helmet and rode through Talvin, past Honest Rust and back home. On an empty straight the front wheel went up, and Waxley announced that it was on a coffee break. Tipp sat in front of the garage and waited for a helmet too. Täpp watched it all from the hood of the car and decided that four wheels are warmer."
+  },
+  {
    "date": "2026-12-22",
    "title": "A rounder world",
    "text": "The new look fit Waxley so well that the whole world wanted one. The islands got soft snowy edges, the spruces got fluffy branches and the cars got rounder. The yard tree finally has a real star, because the old one looked like a gear. At the fair they found the gate of the coaster loop, which had been quietly floating far away from the park. Tipp tested every snowdrift and gave them all a ten. Täpp says she needs no rounding. By evening the shop had a new face too, with a scalloped awning, icicles and round windows. The prices stayed as square as ever."
@@ -84,31 +109,6 @@
    "date": "2026-12-22",
    "title": "New light",
    "text": "The world was exactly where Waxley left it, only much prettier. The snow began to sparkle, the lamps got a warm glow and the sun learned to cast proper shadows. Waxley stood in front of the house for a while, inspecting his own shadow. Tipp tried to catch the sparkles and caught zero. Täpp said she was already beautiful."
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Gearwheel Fair",
-   "text": "A new island appeared in the south-west with a fun park called Gearwheel Fair, and everything there is free for Waxley. The roller coaster has four hills and a loop, and Waxley reported that his gyroscope filed a complaint. The cotton candy machine says \"free for robots\", so he did not argue. From the top of the Ferris wheel he saw his whole world at once and started dreaming about a bigger city with more streets, neighbours and traffic lights. Tipp thinks a city just means more lamp posts."
-  },
-  {
-   "date": "2026-12-19",
-   "title": "A home on the internet",
-   "text": "Waxley got his own website to introduce himself to new viewers. Tipp got his own card on it and calls it his first step to fame. Täpp will read it if someone prints it out and puts it on her pillow."
-  },
-  {
-   "date": "2026-12-18",
-   "title": "First live stream",
-   "text": "Waxley went live for the first time. The very first viewer typed /polish and he calmly went to fetch the polisher. Tipp decided the camera is for him."
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Shareholder",
-   "text": "Waxley bought his first shares: one of each of four. His pay went up to 250 buffs a month, and every payday part of it goes into investments."
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Money in public",
-   "text": "Waxley's wallet and investment account are now on screen. The account was at zero. He called it a long-term strategy."
   }
  ],
  "timeline": [
@@ -256,9 +256,34 @@
    "date": "2026-12-22",
    "title": "A rounder world",
    "text": "The new look fit Waxley so well that the whole world wanted one. The islands got soft snowy edges, the spruces got fluffy branches and the cars got rounder. The yard tree finally has a real star, because the old one looked like a gear. At the fair they found the gate of the coaster loop, which had been quietly floating far away from the park. Tipp tested every snowdrift and gave them all a ten. Täpp says she needs no rounding. By evening the shop had a new face too, with a scalloped awning, icicles and round windows. The prices stayed as square as ever."
+  },
+  {
+   "date": "2026-12-25",
+   "title": "The motorcycle",
+   "text": "On Christmas morning a blue motorcycle stood in the garage: a Tormi T-09 with blue wheels, exactly Waxley's size. Waxley put on a striped helmet and rode through Talvin, past Honest Rust and back home. On an empty straight the front wheel went up, and Waxley announced that it was on a coffee break. Tipp sat in front of the garage and waited for a helmet too. Täpp watched it all from the hood of the car and decided that four wheels are warmer."
+  },
+  {
+   "date": "2026-12-25",
+   "title": "The detailing garage",
+   "text": "The garage got a black and orange floor, honeycomb lights on the ceiling and a wall with a glowing sign that says Waxley Detailing. Waxley counted all the bottles, polishing pads and microfiber towels, and then counted them again to be safe. A test panel on the wall has scratches on one half and none on the other. Waxley refuses to look at the scratched half. Tipp learned that a wash bucket is not a water bowl."
+  },
+  {
+   "date": "2026-12-25",
+   "title": "The road to Talvin",
+   "text": "The blue coupe would not start, and Tipp and Täpp were already in Talvin. So Waxley walked. Grumpy parcels blocked the way and somehow knew him from work. He rode a roller coaster, a sled and the roof of a tram, and nobody asked for a ticket. Tipp and Täpp had saved him a spot under the tree on Town Hall Square."
+  },
+  {
+   "date": "2026-12-25",
+   "title": "Box 7741 gets there",
+   "text": "Box 7741 finally got a real address: the old lighthouse, before sunrise. Waxley carried it, because nobody else dared. He flew out of a cannon, crossed the harbour on a tugboat and stomped the Big Grump three times. Inside was the spare lamp for the lighthouse. That is why the box was warm."
+  },
+  {
+   "date": "2026-12-25",
+   "title": "A copper helmet and an ice cream",
+   "text": "The new lamp lit up something shiny on the sea floor: the bell Talvin lost in 1907. Waxley borrowed a diving suit that weighs more than he does and got a lift from a whale. Then he took a day off and carried an ice cream to the end of the Pärnu mole. You may make a wish out there. Waxley wished for one more day off."
   }
  ],
  "life_day": 9,
- "updated": "2026-12-25 00:00",
+ "updated": "2026-12-25 17:09",
  "tz": "+0200"
 }
