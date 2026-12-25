@@ -1056,7 +1056,7 @@ if(LIVE){document.body.classList.add("live");document.title="Waxley live";const 
   // taskust väljuv Waxley: tagant tulijad annavad teed
   K.annaTeed=q=>{if(!drive||!ise.soit||K.tasku==null)return 99;const[, ,rr,ff]=LINNF(q.x,q.y);if(rr>31)return 99;const d=vahe(K.tasku,ff)*g*RA;return d>q.L/2+2.5&&d<30?d-q.L/2-3:99};
   // --- trammid ja trollid sõidavad ühel rajal (r 24) ringi, peatused 300 ja 110 kraadi juures ---
-  const TR=[],LT=2*PI*RT,rühm=(n,vanem=S)=>{const o=new T.Group();o.rotation.order="YXZ";vanem.add(o);K.obj[n]=o;return o};
+  const TR=window.__TR=[],LT=window.LINN_LT=2*PI*RT,rühm=(n,vanem=S)=>{const o=new T.Group();o.rotation.order="YXZ";vanem.add(o);K.obj[n]=o;return o};
   AS.trammid.forEach((_,i)=>TR.push({liik:"tramm",i,L:14.1,s:i*LT/2,v:0,vm:5.2,ootab:0,o:[0,1,2].map(k=>rühm(`LT${i}_${k}`))}));
   AS.trollid.forEach((_,i)=>{const o=rühm("LR"+i),q=MD.troll;TR.push({liik:"troll",i,L:7.4,s:LT/4+i*LT/2,v:0,vm:5.6,ootab:0,veer:0,o:[o],r:q.r,rattad:q.rattad.map(([x,y],k)=>{const w=rühm(`LR${i}_r${k}`,o);w.position.set(x,q.r,-y);w.scale.setScalar(q.r/.33);return w})})});
   const pane=(o,f,r=RT,h=.012,pp=0)=>{const[x,y]=P0(r,f);o.position.set(x,h,-y);o.rotation.set(0,siht(f)+pp,0)};
@@ -2023,6 +2023,11 @@ if(LIVE){document.body.classList.add("live");document.title="Waxley live";const 
  let eelmine=[];ESE.m_linn=()=>{const l=SUURI.kohad.filter(q=>!eelmine.includes(q[1])).map(q=>[Math.hypot(X0+q[6]-me.x,Y0+q[7]-me.y)*(.6+Math.random()*.8),q]).sort((a,b)=>a[0]-b[0]).slice(0,2).map(q=>q[1]);eelmine=[...eelmine,...l.map(q=>q[1])].slice(-12);return l.map(q=>({mine:[X0+q[6],Y0+q[7]],vaata:[X0+q[3],Y0+q[4]],tee:"taevas",aeg:7,alg:()=>ytle(rnd(JUTT[q[1]]||["Talvin is bigger than I remembered."]))}))};SILT.m_linn="exploring big Talvin";
  SUUR.jaluta=()=>{const p=[me.x,me.y,me.a];ise.nimi="m_linn";ise.nr=MANG.nr++;ise.tee=[];ise.sammud=ESE.m_linn();ise.i=-1;[me.x,me.y,me.a]=p;jargmine()};SUUR.JK=JK;SUUR.vali=vali}
 
+ // pool liiklust maha (25.12.2026: liiga tihe, laps ei mahu sõitma). Ainult mängus, ülekandes on kõik alles
+ {const jäta=(V,l,o)=>{const k=l.map(i=>V[i]);for(const q of V)if(!k.includes(q))for(const x of o(q))x.removeFromParent();V.splice(0,V.length,...k)};
+  jäta(LIIKLUS.V,[0,1,4,7,9,11],q=>[q.o]);LIIKLUS.V.forEach((q,i)=>q.s=i*LIIKLUS.L/6);
+  jäta(SUUR.V,[1,3,5,7,9],q=>[q.o]);for(const R of new Set(SUUR.V.map(q=>q.R))){const l=SUUR.V.filter(q=>q.R===R);l.forEach((q,i)=>q.s=i*R.L/l.length)}
+  const T_=window.__TR;jäta(T_,[0,2],q=>q.o);T_[1].s=T_[0].s+LINN_LT/2}
  // ---------- Avastamine (25.12.2026, 3-aastasele): üllatuskastid, riidekapp, auto ja loomade asjad, puudutused, taevanupp. Kõik piltidega, ilma lugemata. mang.js võtab selle faili sisse. ----------
  const AV=(()=>{
  const m_=(k,v,q={})=>{const o=new T.Mesh(k,new T.MeshStandardMaterial({color:v,roughness:q.r??.55,metalness:q.m||0,emissive:q.e||"#000",emissiveIntensity:q.ei??1,side:q.s||T.FrontSide,transparent:!!q.o,opacity:q.o||1}));o.castShadow=!q.o;return o};
