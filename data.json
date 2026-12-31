@@ -1,10 +1,10 @@
 {
  "money": {
   "wallet": 287.83,
-  "invest": 157.62,
+  "invest": 157.82,
   "deposited": 156.05,
   "holdings": 4,
-  "gain": 1.0,
+  "gain": 1.1,
   "dividends": 0.0
  },
  "goals": [
@@ -294,6 +294,6 @@
   }
  ],
  "life_day": 15,
- "updated": "2026-12-31 20:01",
+ "updated": "2026-12-31 21:01",
  "tz": "+0200"
 }
