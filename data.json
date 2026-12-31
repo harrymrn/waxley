@@ -1,10 +1,10 @@
 {
  "money": {
-  "wallet": 287.83,
-  "invest": 158.56,
-  "deposited": 156.05,
+  "wallet": 462.83,
+  "invest": 233.56,
+  "deposited": 231.05,
   "holdings": 4,
-  "gain": 1.6,
+  "gain": 1.1,
   "dividends": 0.0
  },
  "goals": [
@@ -13,14 +13,14 @@
    "name": "My own car detailing studio",
    "about": "His own business: washing and polishing cars. No more warehouse.",
    "price": 80000,
-   "progress": 0.0036
+   "progress": 0.0058
   },
   {
    "title": "A new car",
    "name": "Glanzburg Spiegel Six",
    "about": "Glanzburg Spiegel Six, the orange sports car on the podium at Honest Rust.",
    "price": 9000,
-   "progress": 0.032
+   "progress": 0.0514
   }
  ],
  "world": {
@@ -294,6 +294,6 @@
   }
  ],
  "life_day": 16,
- "updated": "2027-01-01 00:02",
+ "updated": "2027-01-01 01:02",
  "tz": "+0200"
 }
